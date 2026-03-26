@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MindNest - Videos</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #d1fae5, #fef9c3);
+      color: #333;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .navbar h2 {
+      margin: 0;
+      color: #047857;
+    }
+    .navbar a {
+      text-decoration: none;
+      background: #047857;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 25px;
+      font-size: 14px;
+      transition: background 0.2s;
+    }
+    .navbar a:hover {
+      background: #065f46;
+    }
+
+    /* Header */
+    .header {
+      text-align: center;
+      padding: 40px 20px 20px;
+    }
+    .header h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+      color: #1f2937;
+    }
+    .header p {
+      color: #4b5563;
+      max-width: 600px;
+      margin: 0 auto;
+      font-size: 16px;
+    }
+
+    /* Video Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+      padding: 40px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+    .card h3 {
+      margin: 15px 0 10px;
+      color: #1f2937;
+    }
+    .card p {
+      color: #6b7280;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+    iframe {
+      width: 100%;
+      height: 300px;
+      border-radius: 10px;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #4b5563;
+      background: white;
+      border-top: 1px solid #e5e7eb;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <h2>MindNest</h2>
+    <a href="index.html">⬅ Back to Hub</a>
+  </div>
+
+  <!-- Header -->
+  <div class="header">
+    <h1>Videos</h1>
+    <p>Short educational videos on coping strategies and mindfulness.</p>
+  </div>
+
+  <!-- Video Cards -->
+  <div class="grid">
+    <div class="card">
+      <iframe src="https://www.youtube.com/embed/CGGvrZ4lywI" 
+              title="Stress Relief Tip" frameborder="0" allowfullscreen></iframe>
+      <h3>Stress Relief Tip</h3>
+      <p>Feeling overwhelmed? Take just 15 seconds. Inhale deeply. Exhale slowly. Watch your tension melt away — one breath at a time.</p>
+    </div>
+
+    <div class="card">
+      <iframe src="https://www.youtube.com/embed/voViMILpvws" 
+              title="Quick Coping Strategy for Stress" frameborder="0" allowfullscreen></iframe>
+      <h3>Quick Coping Strategy for Stress</h3>
+      <p>When anxiety hits, take a mindful breath.A simple reset you can do anytime.</p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    © 2025 MindNest. All right

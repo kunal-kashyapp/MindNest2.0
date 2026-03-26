@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>Find Therapist Centres - MindNest</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet"/>
+  <!-- Leaflet map library -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <style>
+    body {
+      margin: 0;
+      background: #f4faf8;
+      font-family: 'Poppins', Arial, sans-serif;
+      color: #263238;
+    }
+    header {
+      background: #4DB6AC;
+      color: #fff;
+      padding: 24px 0 16px 0;
+      text-align: center;
+      letter-spacing: 2px;
+      box-shadow: 0 3px 24px #4DB6AC33;
+    }
+    h1 {
+      font-size: 2.2rem;
+      margin: 0 0 6px 0;
+      font-weight: 600;
+    }
+    #map {
+      width: 98vw; max-width:1200px; height: 360px; margin: 32px auto 18px auto;
+      border-radius: 18px; box-shadow: 0 3px 32px rgba(77,182,172,0.13);
+      display:block;
+      border:2.5px solid #b39ddb44;
+    }
+    .search-section {
+      max-width: 620px;
+      margin: 0 auto 40px;
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: 0 2px 18px 0 #b39ddb22;
+      padding: 26px 20px 16px 20px;
+      position: relative;
+      top: 0;
+    }
+    .search-section input[type="text"] {
+      width:100%;
+      padding:13px 15px;
+      font-size:1.08rem;
+      border:2px solid #A5D6A7;
+      border-radius: 8px;
+      margin-bottom:16px;
+      outline:none;
+      transition: border 0.18s, box-shadow 0.18s;
+    }
+    .search-section input[type="text"]:focus {
+      border:2px solid #4DB6AC;
+      box-shadow: 0 2px 8px #A5D6A733;
+    }
+    #centreList {
+      list-style:none;padding:0;margin:0;
+      max-height:315px;
+      overflow-y:auto;
+      background: #FDF6EC;
+      border-radius:8px;
+      border:1.5px solid #f0e8d9;
+    }
+    #centreList li {
+      margin-bottom:17px;
+      padding:13px 11px;
+      background:#fafcf9;
+      border-radius:7px;
+      box-shadow:0 1.5px 8px 0 #e2e6eb15;
+      border-left:5px solid #B39DDB;
+    }
+    #centreList strong { color:#4DB6AC; font-size:1.08rem;}
+    #centreList a { color:#4DB6AC; text-decoration:underline; word-break: break-all;}
+    #centreList em { color:#A5D6A7; }
+    #noResults { color:#a0a0a0; margin: 13px; }
+    @media (max-width:750px) {
+      #map { height: 270px; }
+      .search-section { padding: 15px 2vw 9px 2vw;}
+    }
+    @media (max-width:560px) {
+      #map {height:170px;}
+      .search-section {padding:7px 0 6px;}
+    }
+    footer {
+      margin-top: 34px;
+      padding: 18px;
+      text-align: center;
+      color: #b39ddb;
+      background: #fcf9f3;
+      border-top: 2px solid #f4f0e9;
+      font-size: 1rem;
+      letter-spacing: 0.045em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Find Therapist Centres</h1>
+    <div style="font-size: 1.05rem; color:#fdf6ec;">Browse all verified mental health centres near you</div>
+  </header>
+  <main>
+    <!-- Your map goes here -->
+    <div id="map"></div>
+    <!-- Searchable centre list -->
+    <section class="search-section">
+      <input 
+        type="text"
+        id="searchPincode"
+        placeholder="🔍 Search by Pincode..."
+        oninput="renderCentreList()"
+        aria-label="Search centres by pincode"
+      />
+      <ul id="centreList" aria-live="polite"></ul>
+    </section>
+  </main>
+  <footer>
+    &copy; 2025 MindNest | All rights reserved | For informational/demo purposes only
+  </footer>
+  <!-- Therapist centre data -->
+  <script src="therapist_centres_geocoded.js"></script>
+  <!-- Map and centre rendering -->
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      // Leaflet map setup
+      if(typeof L !== "undefined" && typeof centres !== "undefined" && Array.isArray(centres)){
+        var map = L.map('map').setView([22.5, 78.9], 5.1);
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+          maxZoom: 18,
+          attribution: '© OpenStreetMap contributors'
+        }).addTo(map);
+
+        // Add pins
+        centres.forEach(function(c) {
+          if (c.lat && c.lng) {
+            L.marker([c.lat, c.lng])
+            .addTo(map)
+            .bindPopup(
+              "<strong>" + c.name + "</strong><br>" +
+              c.address + " (<b>" + (c.pincode || 'N/A') + "</b>)<br>" +
+              "Therapist: " + c.therapist + "<br>" +
+              "Contact: " + c.contact + "<br>" +
+              "Email: <a href='mailto:" + c.email + "'>" + c.email + "</a><br>" +
+              "Timing: " + c.time
+            );
+          }
+        });
+      } else {
+        document.getElementById('map').innerHTML = "<div style='padding:2em;color:red;'>Map library or data not loaded!</div>";
+      }
+    });
+  </script>
+  <script>
+    function renderCentreList() {
+      const search = document.getElementById('searchPincode').value.trim();
+      const listEl = document.getElementById('centreList');
+      let html = '';
+      if (typeof centres === "undefined" || !Array.isArray(centres)) {
+        html = "<li>No centre data loaded.</li>";
+        listEl.innerHTML = html;
+        return;
+      }
+      const filtered = !search
+        ? centres
+        : centres.filter(c => c.pincode && c.pincode.includes(search));
+      if (filtered.length === 0) {
+        html = `<li id="noResults">No centres found for this pincode.</li>`;
+      } else {
+        html = filtered.map(c => `
+          <li>
+            <strong>${c.name}</strong><br>
+            <span>${c.address}</span> (<b>${c.pincode || 'N/A'}</b>)<br>
+            Therapist: <em>${c.therapist}</em><br>
+            Contact: <a href="tel:${c.contact}">${c.contact}</a><br>
+            Email: <a href="mailto:${c.email}">${c.email}</a><br>
+            Timing: ${c.time}
+          </li>
+        `).join('');
+      }
+      listEl.innerHTML = html;
+    }
+    window.addEventListener('DOMContentLoaded', () => setTimeout(renderCentreList, 250));
+  </script>
+</body>
+</html>

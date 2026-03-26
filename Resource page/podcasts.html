@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MindNest - Podcasts</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #d1fae5, #fef9c3);
+      color: #333;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .navbar h2 {
+      margin: 0;
+      color: #047857;
+    }
+    .navbar button {
+      background: #047857;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .navbar button:hover {
+      background: #065f46;
+    }
+
+    /* Page Header */
+    .header {
+      text-align: center;
+      padding: 50px 20px 20px;
+    }
+    .header h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+      color: #1f2937;
+    }
+    .header p {
+      color: #4b5563;
+      max-width: 600px;
+      margin: 0 auto;
+      font-size: 16px;
+    }
+
+    /* Podcast Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      padding: 40px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+    .thumbnail {
+      width: 100%;
+      height: 200px;         /* Fixed equal height */
+      object-fit: cover;     /* Crop/scale to fit nicely */
+      display: block;
+    }
+    .content {
+      padding: 20px;
+    }
+    .content h3 {
+      margin: 10px 0;
+      color: #1f2937;
+    }
+    .content p {
+      color: #6b7280;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+    .content a {
+      display: inline-block;
+      text-decoration: none;
+      background: #047857;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 20px;
+      font-size: 14px;
+      transition: background 0.2s;
+    }
+    .content a:hover {
+      background: #065f46;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #4b5563;
+      background: white;
+      border-top: 1px solid #e5e7eb;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <h2>MindNest</h2>
+    <button>Find Centres on Map</button>
+  </div>
+
+  <!-- Header -->
+  <div class="header">
+    <h1>Podcasts</h1>
+    <p>Listen to expert talks and inspiring student stories on mental health and well-being.</p>
+  </div>
+
+  <!-- Podcast Cards -->
+  <div class="grid">
+    <!-- Podcast 1 -->
+    <div class="card">
+      <img class="thumbnail" src="https://img.youtube.com/vi/FN0_ow76hU8/hqdefault.jpg" alt="Podcast Thumbnail">
+      <div class="content">
+        <h3>Your Phone & Sitting Are Destroying Your Brain: Here's How to Fix It</h3>
+        <p>In this enlightening episode, Dr. Aditi Nerurkar delves into how excessive screen time and prolonged sitting are impacting our mental health. Discover practical strategies to reset your brain and reclaim your well-being</p>
+        <a href="https://www.youtube.com/watch?v=FN0_ow76hU8" target="_blank">Listen Now</a>
+      </div>
+    </div>
+
+    <!-- Podcast 2 -->
+    <div class="card">
+      <img class="thumbnail" src="https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/8e62b9ec-121d-4c8d-abcc-1613b9c4cff3/HaileyHardcastle_2020X-embed.jpg?c=1050,550&w=1050" alt="Podcast Thumbnail">
+      <div class="content">
+        <h3>The Necessity of Mental Health Days in Schools</h3>
+        <p>Hailey Hardcastle explains why mental health days are essential for students, sharing her personal experiences and advocating for schools to support student well-being.</p>
+        <a href="https://youtu.be/1qq7lDL-bzY?si=N37_DukEV_4G_M9q" target="_blank">Listen Now</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    © 2025 MindNest. All rights reserved.
+  </div>
+
+</body>
+</html>

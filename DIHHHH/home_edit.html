@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>MindNest - Mental Wellness for Students</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --primary-color:#84dbcd;
+      --secondary-color:#d7f7ec;
+      --text-primary: #1F2937;
+      --text-secondary: #4B5563;
+      --accent-color: #2DD4BF;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--secondary-color);
+      color: var(--text-primary);
+      margin: 0;
+      padding: 0;
+    }
+    /* HEADER */
+    .navbar {
+      background: #fff;
+      display: flex;
+      align-items: center;
+      flex-direction: row;
+      justify-content: space-between;
+      padding: 18px 44px 18px 22px;
+      box-shadow: 0 1px 0 #e0f2f1;
+    }
+    .navbar-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .navbar img {
+      height: 40px;
+      width: 40px;
+      border-radius: 4px;
+      object-fit: cover;
+      margin-right: 8px;
+      border: none;
+    }
+    .navbar .brand {
+      font-weight: bold;
+      font-size: 1.75rem;
+      color: #164a36;
+      letter-spacing: -1.5px;
+      display: inline-block;
+      vertical-align: middle;
+    }
+    .navbar-right {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+    }
+    .navbar nav {
+      display: flex; gap:26px;
+      align-items:center;
+    }
+    .navbar a {
+      text-decoration: none;
+      color: #222f3e;
+      font-weight: 500;
+      font-size: 1.05rem;
+      transition: color .17s;
+      padding: 2px 2px;
+    }
+    .navbar a:hover {
+      color: #16907c;
+    }
+    .navbar .profile-btn {
+      background: #416152;
+      color: #fff;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+      border-radius: 24px;
+      padding: 11px 28px;
+      border: none;
+      font-size: 1.1rem;
+      transition: background .18s, color .18s;
+      margin-left: 18px;
+      cursor:pointer;
+    }
+    .navbar .profile-btn:hover {
+      background: #224d39;
+    }
+
+    .header-section {
+      width: 95vw;
+      max-width: 960px;
+      margin: 40px auto 0;
+    }
+    .header-gradient {
+      min-height: 270px;
+      border-radius: 2rem;
+      padding: 2.5rem 2.2rem 2rem 2.2rem;
+      background:
+        linear-gradient(to top, rgba(224,242,241,.82), rgba(224,242,241,0) 47%),
+        url("https://lh3.googleusercontent.com/aida-public/AB6AXuDVpEkOeBcW2vrfe36eYThvDqCkYb6APXSZIDpXIs5RpirVK4Km6tKnH58sXSINuu66G_kXy3wpF2qH-MHZC8nKUmpMvd8zdCiNil88JSyVDC2qhh8r3Mn3Q8it8cOWRsUiJp-EWTvNknAyLm8HHHEG3jzdQ3slurtMEBWcQSl0h-SIDS_RVMBQTQyaPZMJ2_PeVVkiD9WFLobf-nfz08CltYx4U1LIdmzEL8mZzv27nDZ7xwJQLTWAbW_UOw5vZKM49nHpmsznug");
+      background-position:center;
+      background-size:cover;
+      box-sizing: border-box;
+      text-align:center;
+      display:flex; flex-direction:column; align-items:center; justify-content:center;
+    }
+    .header-section h1 {
+      font-size: 2.7rem;
+      font-weight: bold;
+      color: var(--text-primary);
+      margin-bottom: 1rem;
+      margin-top: .3rem;
+    }
+    .header-section p {
+      font-size: 1.2rem;
+      color: var(--text-secondary);
+      margin: 0 auto;
+      max-width: 540px;
+      margin-bottom: .3rem;
+    }
+
+    /* Carousel styles */
+    .carousel-container {
+      position: relative;
+      width: 600px; max-width: 99vw;
+      height: 350px;
+      margin: 2.6rem auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .carousel-tile {
+      position: absolute;
+      width: 340px;
+      height: 305px;
+      background: #fff;
+      border-radius: 1.25rem;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.10);
+      padding: 1.15rem 1.2rem;
+      opacity: 0.5;
+      transform: scale(0.94);
+      top: 30px;
+      transition: .4s cubic-bezier(.41,.73,.65,1.02);
+      pointer-events: none;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+    }
+    .carousel-tile.center {
+      left: 50%;
+      transform: translateX(-50%) scale(1.08);
+      z-index: 10;
+      opacity: 1;
+      pointer-events: auto;
+      box-shadow: 0 10px 32px rgba(0,0,0,0.14);
+    }
+    .carousel-tile.left { left: 1px; z-index: 5; }
+    .carousel-tile.right { right: 1px; z-index: 5; }
+    .carousel-arrow {
+      position: absolute;
+      z-index:99;
+      top: 50%;
+      transform: translateY(-50%);
+      background: var(--accent-color);
+      color: #fff;
+      font-size: 1.4rem;
+      border: none;
+      cursor: pointer;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      text-align: center;
+      display: flex; align-items: center; justify-content: center;
+      outline: none;
+    }
+    .carousel-arrow:active { background: #199b8a; }
+    input[type=radio] { display: none; }
+    /* CSS logic for 3-slide carousel */
+    #c1:checked ~ .carousel-container #tile1 { left:50%;transform:translateX(-50%) scale(1.08);z-index:10;opacity:1;pointer-events:auto;}
+    #c1:checked ~ .carousel-container #tile2 { right:1px;left:auto;transform:scale(0.94);z-index:5;opacity:.5;}
+    #c1:checked ~ .carousel-container #tile3 { left:1px;transform:scale(0.94);z-index:5;opacity:.5;}
+    #c2:checked ~ .carousel-container #tile2 { left:50%;transform:translateX(-50%)scale(1.08);z-index:10;opacity:1;pointer-events:auto;}
+    #c2:checked ~ .carousel-container #tile3 { right:1px;left:auto;transform:scale(0.94);z-index:5;opacity:.5;}
+    #c2:checked ~ .carousel-container #tile1 { left:1px;transform:scale(0.94);z-index:5;opacity:.5;}
+    #c3:checked ~ .carousel-container #tile3 { left:50%;transform:translateX(-50%)scale(1.08);z-index:10;opacity:1;pointer-events:auto;}
+    #c3:checked ~ .carousel-container #tile1 { right:1px;left:auto;transform:scale(0.94);z-index:5;opacity:.5;}
+    #c3:checked ~ .carousel-container #tile2 { left:1px;transform:scale(0.94);z-index:5;opacity:.5;}
+    @media (max-width: 990px) {
+      .navbar { flex-wrap: wrap; padding:10px; }
+      .navbar-left {gap:5px;}
+      .navbar-right nav { gap:13px;}
+      .header-section { width:100vw; }
+      .carousel-container { width:99vw; }
+      .carousel-tile { width:92vw; min-width:190px; }
+    }
+    /* FOOTER */
+    .site-footer {
+      background:#fff;
+      margin-top:3.5rem;
+      padding:42px 12px 16px 12px;
+      border-radius: 18px 18px 0 0;
+      width: 96vw;
+      max-width:880px;
+      margin-left:auto; margin-right:auto;
+      box-shadow:0 2px 28px 0 rgba(0,0,0,0.05);
+      text-align: center;
+    }
+    .site-footer h2 {
+      font-size:2.2rem;font-weight: bold;
+      margin-bottom: 15px;
+      margin-top: 0;
+    }
+    .site-footer p {
+      font-size:1.18rem; color:#4B5563; margin-bottom:18px;
+    }
+    .cta-btn {
+      padding: 14px 38px;
+      background: #159e89;
+      color: #fff;
+      font-size: 1.21rem;
+      font-weight: bold;
+      border-radius: 2rem;
+      border: none;
+      margin-bottom: 30px;
+      margin-top:10px;
+      cursor:pointer;
+      transition: background .2s;
+      letter-spacing: 0.04em;
+    }
+    .cta-btn:hover { background:#088171; }
+    .footer-links {
+      display: flex;
+      justify-content:center;
+      gap:30px;
+      margin-bottom:8px;
+    }
+    .footer-links a {
+      color: #2e3a46;
+      text-decoration: none;
+      font-size: 1.08rem;
+      font-weight:500;
+      transition: color 0.16s;
+    }
+    .footer-links a:hover { color: #11b7a2; }
+    .copyright {
+      color: #4B5563;
+      margin-top: 2px;
+      margin-bottom: 2px;
+      font-size: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation/Header: LOGO & NAME LEFT, LINKS RIGHT -->
+  <div class="navbar">
+    <div class="navbar-left">
+      <img src="MindNest Logo without eext.png" alt="logo" />
+      <span class="brand">MindNest</span>
+    </div>
+    <div class="navbar-right">
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Resources</a>
+        <a href="#">Contact</a>
+        <button class="profile-btn">PROFILE</button>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Header section above tiles -->
+  <div class="header-section fade-in">
+    <div class="header-gradient">
+      <h1>Your Mental Wellness, Our Priority</h1>
+      <p>
+        MindNest provides confidential and personalized mental health support for students, ensuring a safe space for your well-being.
+      </p>
+    </div>
+  </div>
+
+  <!-- Carousel radio controls -->
+  <input type="radio" name="carousel" id="c1" checked>
+  <input type="radio" name="carousel" id="c2">
+  <input type="radio" name="carousel" id="c3">
+
+  <div class="carousel-container">
+    <!-- Tile 1 -->
+    <div id="tile1" class="carousel-tile center">
+      <div style="display:flex;align-items:center;gap:.7rem;">
+        <img src="image.jpg" width="44" height="44" style="border-radius:50%;">
+        <div>
+          <b>Sara Malik</b><br>
+          <small>B.Tech Student</small>
+        </div>
+      </div>
+      <div style="margin-top:.8rem;font-size:1.08rem;line-height:1.38;">
+        MindNest helped me manage my exam anxiety with easy-to-follow resources and caring support.<br>
+        The counseling sessions were life-changing for my academic stress.
+      </div>
+      <img src="image.jpg" style="width:100%;height:86px;object-fit:cover;border-radius:.7rem;margin-top:.9rem;margin-bottom:.3rem;">
+      <div style="display:flex;gap:6px;">
+        <img src="image.jpg" width="42" height="28" style="border-radius:6px;">
+        <img src="image.jpg" width="42" height="28" style="border-radius:6px;">
+        <img src="image.jpg" width="42" height="28" style="border-radius:6px;">
+        <img src="image.jpg" width="42" height="28" style="border-radius:6px;">
+      </div>
+    </div>
+    <!-- Tile 2 -->
+    <div id="tile2" class="carousel-tile right">
+      <div style="display:flex;align-items:center;gap:.7rem;">
+        <img src="image.jpg" width="44" height="44" style="border-radius:50%;">
+        <div>
+          <b>Arjun Rao</b><br>
+          <small>MCA Student</small>
+        </div>
+      </div>
+      <div style="margin-top:.8rem;font-size:1.08rem;line-height:1.38;">
+        I found a safe space to talk about mental health without judgment.<br>
+        The interactive chat and quick response from MindNest gave me so much relief in tough times.
+      </div>
+      <img src="image.jpg" style="width:100%;height:86px;object-fit:cover;border-radius:.7rem;margin-top:.9rem;margin-bottom:.3rem;">
+      <div style="display:flex;gap:6px;">
+        <img src="image.jpg" width="42" height="28" style="border-radius:6px;">
+        <img src="image.jpg" width="42" height="28" style="border-radius:6px;">
+        <img src="image.jpg" width="42" height="28" style="border-radius:6px;">
+        <img src="image.jpg" width="42" height="28" style="border-radius:6px;">
+      </div>
+    </div>
+    <!-- Tile 3 -->
+    <div id="tile3" class="carousel-tile left">
+      <div style="display:flex;align-items:center;gap:.7rem;">
+        <img src="image.jpg" width="44" height="44" style="border-radius:50%;">
+        <div>
+          <b>Priya Sharma</b><br>
+          <small>BBA Student</small>
+        </div>
+      </div>
+      <div style="margin-top:.8rem;font-size:1.08rem;line-height:1.38;">
+        The resources and workshops on MindNest helped me build confidence and manage my daily life better. Grateful for the supportive student community!
+      </div>
+      <img src="image.jpg" style="width:100%;height:86px;object-fit:cover;border-radius:.7rem;margin-top:.9rem;margin-bottom:.3rem;">
+      <div style="display:flex;gap:6px;">
+        <img src="image.jpg" width="42" height="28" style="border-radius:6px;">
+        <img src="image.jpg" width="42" height="28" style="border-radius:6px;">
+        <img src="image.jpg" width="42" height="28" style="border-radius:6px;">
+        <img src="image.jpg" width="42" height="28" style="border-radius:6px;">
+      </div>
+    </div>
+    <!-- Arrows for navigation between tiles -->
+    <label class="carousel-arrow" for="c3" style="left:-40px;">‹</label>
+    <label class="carousel-arrow" for="c2" style="right:-40px;">›</label>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+  <h2>Ready to Prioritize Your Mental Health?</h2>
+  <p>Join MindNest today and take the first step towards a healthier, happier you.</p>
+  <a href="#" class="cta-btn" style="display:inline-block; margin-bottom:32px; margin-top:15px;">GET STARTED</a>
+  <div style="height:18px;"></div>
+  <div class="footer-links" style="margin-bottom:14px; margin-top:7px;">
+    <a href="#">Privacy Policy</a>
+    <a href="#">Terms of Service</a>
+    <a href="#">Contact Us</a>
+  </div>
+  <div class="copyright">
+    © 2025 MindNest. All rights reserved.
+  </div>
+</footer>
+
+</body>
+</html>

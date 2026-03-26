@@ -1,0 +1,141 @@
+<html>
+<head>
+<meta charset="utf-8"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>MindNest - Mental Wellness for Students</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #84dbcd;
+        --secondary-color: #d7f7ec;
+      }
+      .fade-in {
+        animation: fadeIn 1s ease-in-out;
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+</style>
+</head>
+<body class="bg-gray-50" style="font-family: 'Poppins', 'Inter', 'Lato', sans-serif;">
+<div class="relative flex min-h-screen w-full flex-col bg-white group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-start whitespace-nowrap px-10 py-4 shadow-sm">
+<div class="flex items-center gap-3 text-slate-800">
+    <img src="MindNest Logo (1).png" alt="MindNest Logo" class="h-8 w-auto"/>
+    <h2 class="text-2xl font-bold" style="color:hsl(152,69%,19%)">
+          <a href="HOME.html" style="text-decoration: none;">MindNest</a>
+        </h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-8">
+<a class="text-slate-600 text-base font-medium hover:text-[var(--primary-color)] transition-colors" href="HOME.html">Home</a>
+<a class="text-slate-600 text-base font-medium hover:text-[var(--primary-color)] transition-colors" href="ABOUT.html">About</a>
+<a class="text-slate-600 text-base font-medium hover:text-[var(--primary-color)] transition-colors" href="IMPACT.html">Services</a>
+<a class="text-slate-600 text-base font-medium hover:text-[var(--primary-color)] transition-colors" href="Resource_hub.html">Resources</a>
+<a class="text-slate-600 text-base font-medium hover:text-[var(--primary-color)] transition-colors" href="CONTACT.html">Contact</a>
+<a href="profiledashboard.html" target="_blank" class="inline-flex items-center gap-1 rounded-full border border-[var(--primary-color)] bg-[var(--primary-color)] px-5 py-2 text-white font-semibold shadow-sm hover:bg-white hover:text-[var(--primary-color)] hover:border-[var(--primary-color)] transition-colors">
+  Profile
+</a>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<section class="relative bg-cover bg-center py-24 px-10 text-white" style='background-image: linear-gradient(rgba(125, 211, 252, 0.1), rgba(224, 242, 254, 0.3)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBKxRBXmsHZC6Ers9LZ4ka5sdHpHp28e9Ux5fYy-ovAYA5J5aXCPpIL8qRnzZdzsEECam2sYzLmQ_n0v-XphVjOPtUEtjv2X3qrN1Lu5LXo1BK5aKLYk2_l5EFmdJGXRjeflhPs3OYKHQ_zwJMKqB_71HSvjzS6VGNuabxL33NxvmBJ847YQuYF1zeLHA_lLuXH7Mjk_l4JIeSs8_6h3zduIzrmbIEiwGBXxcHHE67xJeIn9tK1ZYXh-mx8vH8GV_5MgOX7w-QXRg");'>
+<div class="absolute inset-0 bg-gradient-to-t from-white to-transparent"></div>
+<div class="relative z-10 mx-auto max-w-4xl text-center fade-in">
+<h1 class="text-slate-800 text-5xl font-black leading-tight tracking-tight">Empowering Minds, Shaping Futures</h1>
+<p class="text-slate-600 mt-4 text-lg font-normal leading-relaxed max-w-3xl mx-auto">
+                    MindNest is a digital mental health and psychological support system designed specifically for students in higher education. We provide early detection, stigma-free support, and data-driven insights to foster a healthier and more resilient student community.
+                </p>
+</div>
+</section>
+<h2 class="text-text-primary text-4xl font-bold leading-tight tracking-tight text-center mb-12">Core Features</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- AI Chatbot Card -->
+<div class="flex flex-col gap-4 rounded-3xl border border-transparent bg-white hover:bg-[rgb(255,242,226)] p-6 text-center items-center shadow-lg shadow-gray-200/50 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+<div class="w-16 h-16 rounded-full bg-primary-color flex items-center justify-center text-accent-color mb-4">
+<span class="material-symbols-outlined text-4xl">smart_toy</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-text-primary text-xl font-semibold leading-tight">AI Chatbot</h3>
+<p class="text-text-secondary text-base font-normal leading-relaxed">Immediate support &amp; coping strategies</p>
+<a href="http://localhost:8501" target="_blank" rel="noopener"><u>Talk to AI</u></a>
+</div>
+</div>
+<!-- Confidential Booking Card -->
+<div class="flex flex-col gap-4 rounded-3xl border border-transparent bg-white hover:bg-[rgb(255,242,226)] p-6 text-center items-center shadow-lg shadow-gray-200/50 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+<div class="w-16 h-16 rounded-full bg-primary-color flex items-center justify-center text-accent-color mb-4">
+<span class="material-symbols-outlined text-4xl">lock</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-text-primary text-xl font-semibold leading-tight">Confidential Booking</h3>
+<p class="text-text-secondary text-base font-normal leading-relaxed">Anonymous counselling appointments</p>
+<a href="booking.html"><u>Book now</u></a>
+</div>
+</div>
+<!-- Analytics Dashboard Card -->
+<div class="flex flex-col gap-4 rounded-3xl border border-transparent bg-white hover:bg-[rgb(255,242,226)] p-6 text-center items-center shadow-lg shadow-gray-200/50 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+<div class="w-16 h-16 rounded-full bg-primary-color flex items-center justify-center text-accent-color mb-4">
+<span class="material-symbols-outlined text-4xl">analytics</span>
+</div>
+<div class="flex flex-col gap-2">
+  <h3 class="text-text-primary text-xl font-semibold leading-tight">Dashboard</h3>
+  <p class="text-text-secondary text-base font-normal leading-relaxed">Anonymized mental health insights</p>
+  <a href="http://localhost:8502" target="_blank" rel="noopener"><u>View now</u></a>
+</div>
+</div>
+<!-- Offline Map Resource Card -->
+<div class="flex flex-col gap-4 rounded-3xl border border-transparent bg-white hover:bg-[rgb(255,242,226)] p-6 text-center items-center shadow-lg shadow-gray-200/50 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+  <div class="w-16 h-16 rounded-full bg-primary-color flex items-center justify-center text-accent-color mb-4">
+    <span class="material-symbols-outlined text-4xl">map</span>
+  </div>
+  <div class="flex flex-col gap-2">
+    <h3 class="text-text-primary text-xl font-semibold leading-tight">Offline Map Resource</h3>
+    <p class="text-text-secondary text-base font-normal leading-relaxed">Explore local support & resources offline</p>
+    <a href="map.html" target="_blank" rel="noopener"><u>Open Map</u></a>
+  </div>
+</div>
+
+</section>
+</div>
+</main>
+<section class="bg-white py-24 px-10">
+<div class="mx-auto max-w-4xl text-center fade-in">
+<h2 class="text-slate-800 text-4xl font-bold tracking-tight">Ready to make a difference?</h2>
+<p class="text-slate-600 mt-4 text-lg max-w-2xl mx-auto">Join MindNest today and be a part of a healthier, more supportive future for students.</p>
+</div>
+</section>
+</main>
+<footer class="bg-[var(--secondary-color)] py-10 px-5 text-center">
+<div class="mx-auto max-w-6xl">
+<div class="flex flex-wrap items-center justify-center gap-x-8 gap-y-4 mb-6">
+<a class="text-slate-600 text-base hover:text-[var(--primary-color)] transition-colors" href="TERMS N CONDITIONS.html">Privacy Policy</a>
+<a class="text-slate-600 text-base hover:text-[var(--primary-color)] transition-colors" href="TERMS N CONDITIONS.html">Terms of Service</a>
+<a class="text-slate-600 text-base hover:text-[var(--primary-color)] transition-colors" href="CONTACT.html">Contact Us</a>
+</div>
+<p class="text-slate-500 text-sm">© 2025 MindNest. All rights reserved.</p>
+</div>
+</footer>
+</div>
+</div>
+</body>
+</html>

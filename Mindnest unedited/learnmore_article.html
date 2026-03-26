@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MindNest | Latest Mental Health Articles</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {font-family: 'Segoe UI', Arial, sans-serif; background: #f5f7fa; margin: 0;}
+    .container {max-width: 1200px; margin: 40px auto; background: #fff; border-radius: 18px; box-shadow: 0 8px 36px rgba(34,64,94,0.14); padding: 45px 23px;}
+    h1 {color: #0969da; text-align: center; margin-bottom: 10px;}
+    .date-label {text-align: center; color: #888; margin-bottom: 30px; font-size: 1.1rem;}
+    .articles-grid {display: flex; flex-wrap: wrap; gap: 25px; justify-content: center;}
+    .article-card {
+      background: #f8fafc;
+      border-radius: 13px;
+      box-shadow: 0 1px 12px rgba(16,185,129,0.08);
+      padding: 30px 21px 24px 21px;
+      min-width: 265px; max-width: 350px;
+      flex: 1 1 265px; display: flex; flex-direction: column; justify-content: space-between;
+      border-left: 5px solid #10b981;
+      transition: transform 0.18s;
+    }
+    .article-card:hover {transform: translateY(-7px) scale(1.027);}
+    .article-title {font-size: 1.16em; color: #093855; font-weight: 600; margin-bottom: 9px;}
+    .article-summary {color: #41576b; font-size: 0.97em; margin-bottom: 13px;}
+    .article-source {color: #777; font-size: 0.93em; margin-bottom: 10px;}
+    .read-more-btn {
+      background: linear-gradient(90deg,#10b981 34%,#0891b2 100%);
+      color:#fff; margin-top:10px; padding: 8px 18px;
+      border: none; border-radius: 6px; font-weight: 600; cursor: pointer;
+      box-shadow: 0 1px 4px rgba(16,185,129,0.08);
+      text-decoration: none; display: inline-block; font-size: 1em;
+      transition: background 0.2s;
+    }
+    .read-more-btn:hover {background: linear-gradient(80deg,#0891b2 60%,#10b981 100%);}
+    @media (max-width: 600px) {.container{padding: 5px;} .articles-grid{gap:13px;}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Daily Curated Mental Health Articles</h1>
+    <div class="date-label" id="dateLabel"></div>
+    <div class="articles-grid" id="articles"></div>
+  </div>
+  <script>
+    const articles = [
+      // DAY 1
+      [
+        {
+          title: "Mental health of adolescents (WHO)",
+          summary: "Official 2025 WHO fact sheet on adolescent mental disorders, global trends, and evidence-based support strategies.",
+          url: "https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health",
+          source: "World Health Organization"
+        },
+        {
+          title: "Students’ wellbeing in positive higher education",
+          summary: "How positive psychology frameworks can help students flourish in college: concepts and actionable advice.",
+          url: "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2025.1607364/full",
+          source: "Frontiers in Education (2025)"
+        },
+        {
+          title: "Addressing mental health in university students",
+          summary: "The vital role of universities in student mental health and best practices for campus support.",
+          url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12213389/",
+          source: "NIH PMC (2025)"
+        },
+        {
+          title: "Evaluating stress reduction interventions in depression",
+          summary: "Systematic review of yoga, mindfulness, and behavioral therapies for depression and stress.",
+          url: "https://www.ijcmph.com/index.php/ijcmph/article/view/13709",
+          source: "Int. Journal of Community Medicine (2025)"
+        },
+        {
+          title: "Self-help guides and apps for students",
+          summary: "Psychologist-written guides for anxiety, low mood, sleep and mindful habits.",
+          url: "https://intranet.birmingham.ac.uk/student/taking-care-of-yourself/self-help-guides.aspx",
+          source: "University of Birmingham"
+        }
+      ],
+      // DAY 2
+      [
+        {
+          title: "Seven Self-care Tips for College Students",
+          summary: "Smart, actionable self-care ideas for balancing academics, stress, and student life.",
+          url: "https://www.mentalhealthfirstaid.org/2025/03/seven-self-care-tips-for-college-students/",
+          source: "Mental Health First Aid"
+        },
+        {
+          title: "Stress Management Techniques for 2025",
+          summary: "Newest evidence-based stress management techniques, with FAQs and coping methods.",
+          url: "https://www.adaptivebehavioralservices.com/mental-wellness-blog/stress-management-techniques",
+          source: "Adaptive Behavioral Services (2025)"
+        },
+        {
+          title: "Mindfulness-Based Stress Reduction for Students",
+          summary: "How online mindfulness programs significantly reduce stress, anxiety, and depression.",
+          url: "https://www.nature.com/articles/s41598-025-11289-z",
+          source: "Nature Scientific Reports (2025)"
+        },
+        {
+          title: "Effects of online mindfulness-based stress reduction",
+          summary: "Research on digital MBSR and its effectiveness for healthcare professionals and students.",
+          url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12135318/",
+          source: "NIH PMC (2025)"
+        },
+        {
+          title: "Conceptualizing student wellbeing in secondary education",
+          summary: "Latest findings on secondary school student wellbeing and resilience frameworks.",
+          url: "https://www.tandfonline.com/doi/full/10.1080/02673843.2025.2488474",
+          source: "Taylor & Francis (2025)"
+        }
+      ],
+      // DAY 3
+      [
+        {
+          title: "Mental Health on Campus: A Student's Guide",
+          summary: "Strategies for college students to manage mental health and thrive through the year.",
+          url: "https://healthcare.utah.edu/healthfeed/2025/07/mental-health-campus-guide-new-and-returning-college-students",
+          source: "University of Utah (2025)"
+        },
+        {
+          title: "5 Steps to Mental Wellbeing",
+          summary: "NHS guide to daily practices shown to improve mood and resilience—backed by science.",
+          url: "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/five-steps-to-mental-wellbeing/",
+          source: "NHS UK"
+        },
+        {
+          title: "Academic stress and student well-being",
+          summary: "Study of pandemic stressors and their effects on college mental health and academic success.",
+          url: "https://www.nature.com/articles/s41599-025-04698-y",
+          source: "Nature Humanities & Social Sciences (2025)"
+        },
+        {
+          title: "A Human-Centered Approach for Student Mental Health",
+          summary: "Innovative frameworks for student support, peer connection, and wellness technology.",
+          url: "https://www.researchprotocols.org/2025/1/e68368",
+          source: "JMIR Res. Protocols (2025)"
+        },
+        {
+          title: "How to Support Mental Health: A Student's Guide to Daily Wellness",
+          summary: "Affordable, practical ways for students to stay mentally healthy, every day.",
+          url: "https://jmnmedicalcollege.org.in/how-to-support-mental-health-a-students-guide-to-daily-wellness-2025/",
+          source: "JMN Medical College (2025)"
+        }
+      ]
+    ];
+    // Rotate by day
+    const idx = new Date().getDate() % articles.length;
+    const todayArticles = articles[idx];
+
+    const articlesGrid = document.getElementById('articles');
+    todayArticles.forEach(({title, summary, url, source}) => {
+      const card = document.createElement('div');
+      card.className = "article-card";
+      card.innerHTML = `
+        <div>
+          <div class="article-title">${title}</div>
+          <div class="article-summary">${summary}</div>
+          <div class="article-source"><b>Source:</b> ${source}</div>
+        </div>
+        <a class="read-more-btn" href="${url}" target="_blank" rel="noopener">Read Full Article</a>
+      `;
+      articlesGrid.appendChild(card);
+    });
+
+    document.getElementById('dateLabel').textContent = new Date().toLocaleDateString('en-IN', {
+      weekday:'long', year:'numeric', month:'long', day:'numeric'
+    });
+  </script>
+</body>
+</html>

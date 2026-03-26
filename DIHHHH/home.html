@@ -1,0 +1,246 @@
+<html>
+<head>
+<meta charset="utf-8"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>MindNest - Mental Wellness for Students</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color:#84dbcd;
+        --secondary-color:#d7f7ec;
+        --text-primary: #1F2937;
+        --text-secondary: #4B5563;
+        --accent-color: #2DD4BF;
+        
+      }
+      body {
+        font-family: 'Poppins', sans-serif;
+      }
+      .fade-in {
+        animation: fadeIn 1s ease-in-out;
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+     
+
+    </style>
+</head>
+<body class="bg-[var(--secondary-color)] text-[var(--text-primary)]">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden group/design-root">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-start whitespace-nowrap px-12 py-5 bg-white shadow-sm">
+<div class="flex items-center gap-3 text-text-primary">
+  <div class="flex items-center gap-3">
+    <img src="MindNest Logo (1).png" alt="MindNest Logo" class="h-8 w-auto"/>
+    <h2 class="text-2xl font-bold" style="color:hsl(152, 69%, 19%)">MindNest</h2>
+</div>
+</div>
+<div class="flex flex-1 justify-end items-center gap-8">
+<nav class="flex items-center gap-6">
+<a class="text-text-secondary hover:text-accent-color text-base font-medium transition-colors" href="HOME.html">Home</a>
+<a class="text-text-secondary hover:text-accent-color text-base font-medium transition-colors" href="ABOUT.html">About</a>
+<a class="text-text-secondary hover:text-accent-color text-base font-medium transition-colors" href="IMPACT.html">Services</a>
+<a class="text-text-secondary hover:text-accent-color text-base font-medium transition-colors" href="RESOURCES.html">Resources</a>
+<a class="text-text-secondary hover:text-accent-color text-base font-medium transition-colors" href="CONTACT.html">Contact</a>
+</nav>
+<div class="flex gap-3">
+<a href="PROFILE.html" class="bg-[rgb(65,97,82)] text-white rounded-full h-11 px-6 font-bold flex items-center justify-center">
+PROFILE
+</a>
+</div>
+</div>
+</header>
+<main class="flex flex-1 justify-center py-10 px-4 sm:px-6 lg:px-8">
+<div class="layout-content-container flex flex-col max-w-6xl flex-1">
+<section class="fade-in @container">
+<div class="w-full">
+<div class="flex min-h-[520px] flex-col gap-8 rounded-3xl bg-cover bg-center bg-no-repeat items-center justify-center p-8 text-center" style='background-image: linear-gradient(to top, rgba(224, 242, 241, 0.8), rgba(224, 242, 241, 0) 50%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDVpEkOeBcW2vrfe36eYThvDqCkYb6APXSZIDpXIs5RpirVK4Km6tKnH58sXSINuu66G_kXy3wpF2qH-MHZC8nKUmpMvd8zdCiNil88JSyVDC2qhh8r3Mn3Q8it8cOWRsUiJp-EWTvNknAyLm8HHHEG3jzdQ3slurtMEBWcQSl0h-SIDS_RVMBQTQyaPZMJ2_PeVVkiD9WFLobf-nfz08CltYx4U1LIdmzEL8mZzv27nDZ7xwJQLTWAbW_UOw5vZKM49nHpmsznug");'>
+<div class="flex flex-col gap-4 max-w-3xl">
+<h1 class="text-text-primary text-5xl font-bold leading-tight tracking-tight @[480px]:text-6xl">
+                      Your Mental Wellness, Our Priority
+                    </h1>
+<p class="text-text-secondary text-lg font-normal leading-relaxed @[480px]:text-xl">
+                      MindNest provides confidential and personalized mental health support for students, ensuring a safe space for your well-being.
+                    </p>
+</div>
+</div>
+</section>
+<div class="flex justify-center items-center gap-6">
+  <div id="tileContainer" class="flex justify-center items-center gap-6 overflow-hidden"></div>
+<!-- Left Tile -->
+<div id="leftTile" class="w-[150px] h-100 bg-white rounded-xl shadow-lg opacity-40 cursor-pointer transform scale-75 transition-transform transition-opacity duration-500 ease-in-out flex flex-col p-4">
+ <!-- User info row -->
+ <div class="flex items-center gap-4 mb-4">
+ <!-- You can add user image or avatar here -->
+ </div>
+ <!-- Featured photo -->
+ <img src="pic2.jpg" alt="Featured" class="rounded-lg w-full h-40 object-cover mb-4">
+ <!-- Text Content Area -->
+ <div class="flex-1">
+ <h3 class="font-semibold text-lg mb-2">Reviewer Name</h3>
+ <p class="text-gray-600 text-sm overflow-hidden">
+ Short testimonial or description text goes here. Keep it concise and readable.
+ </p>
+ </div>
+</div>
+
+ <!-- Center Tile -->
+<div id="centerTile" class="w-[150px] h-200 bg-white rounded-xl shadow-xl cursor-pointer transition-transform transition-opacity duration-500 ease-in-outtransform scale-100 z-10 flex flex-col p-4">
+ <!-- User info row -->
+ <div class="flex items-center gap-4 mb-4">
+ <!-- Add user avatar or placeholder here if needed -->
+ </div>
+ <!-- Featured photo -->
+ <img src="pic3.jpg" alt="Center" class="rounded-lg w-full h-40 object-cover mb-4">
+ <!-- Text Content Area -->
+   <div class="flex-1">
+ <h3 class="font-semibold text-lg mb-2">Reviewer Name</h3>
+ <p class="text-gray-600 text-sm overflow-hidden">
+ Short testimonial or description text goes here. Keep it concise and readable.
+ </p>
+ </div>
+</div>
+ <!-- Right Tile -->
+ <div id="rightTile" class="w-[150px] h-100 bg-white rounded-xl shadow-xl cursor-pointer transition-transform transition-opacity duration-500 ease-in-out transform scale-100 z-10 flex flex-col p-4">
+ <!-- User info row -->
+ <div class="flex items-center gap-4 mb-4">
+ <!-- Add user avatar or placeholder here if needed -->
+ </div>
+ <!-- Featured photo -->
+ <img src="pic2.jpg" alt="Center" class="rounded-lg w-full h-40 object-cover mb-4">
+ <!-- Text Content Area -->
+ <div class="flex-1">
+ <h3 class="font-semibold text-lg mb-2">Reviewer Name</h3>
+ <p class="text-gray-600 text-sm overflow-hidden">
+ Short testimonial or description text goes here. Keep it concise and readable.
+ </p>
+</div>
+</div>
+<script>
+const leftTile = document.getElementById('leftTile');
+const centerTile = document.getElementById('centerTile');
+const rightTile = document.getElementById('rightTile');
+leftTile.addEventListener('click', () => {
+ // Move left tile to center
+ swapTiles('left');
+});
+rightTile.addEventListener('click', () => {
+ // Move right tile to center
+ swapTiles('right');
+});
+function swapTiles(direction) {
+ if(direction === 'left') {
+ // Swap left and center
+ const tempSrc = centerTile.querySelector('img').src;
+ centerTile.querySelector('img').src = leftTile.querySelector('img').src;
+ leftTile.querySelector('img').src = tempSrc;
+ } else if(direction === 'right') {
+ // Swap right and center
+ const tempSrc = centerTile.querySelector('img').src;
+ centerTile.querySelector('img').src = rightTile.querySelector('img').src;
+ rightTile.querySelector('img').src = tempSrc;
+ }
+}
+function swapTiles(direction) {
+ const leftTile = document.getElementById('leftTile');
+ const centerTile = document.getElementById('centerTile');
+ const rightTile = document.getElementById('rightTile');
+ if(direction === 'left') {
+ // Swap innerHTML (image + text) of center and left tile
+ const tempHTML = centerTile.innerHTML;
+ centerTile.innerHTML = leftTile.innerHTML;
+ leftTile.innerHTML = tempHTML;
+ // Update classes
+ centerTile.classList.remove('opacity-40', 'scale-75');
+ centerTile.classList.add('scale-100', 'z-10');
+ leftTile.classList.add('opacity-40', 'scale-75');
+ leftTile.classList.remove('scale-100', 'z-10');
+ } else if(direction === 'right') {
+ // Swap innerHTML (image + text) of center and right tile
+ const tempHTML = centerTile.innerHTML;
+ centerTile.innerHTML = rightTile.innerHTML;
+ rightTile.innerHTML = tempHTML;
+ // Update classes
+ centerTile.classList.remove('opacity-40', 'scale-75');
+ centerTile.classList.add('scale-100', 'z-10');
+  rightTile.classList.add('opacity-40', 'scale-75');
+ rightTile.classList.remove('scale-100', 'z-10');
+ }
+}
+function swapTiles(direction) {
+ const leftTile = document.getElementById('leftTile');
+ const centerTile = document.getElementById('centerTile');
+ const rightTile = document.getElementById('rightTile');
+ let fromTile, toTile;
+ if (direction === 'left') {
+ fromTile = leftTile;
+ toTile = centerTile;
+ } else {
+ fromTile = rightTile;
+ toTile = centerTile;
+ }
+ // Fade out both tiles
+ fromTile.style.opacity = '0';
+ toTile.style.opacity = '0';
+ setTimeout(() => {
+ // Swap innerHTML content
+ const tempHTML = toTile.innerHTML;
+ toTile.innerHTML = fromTile.innerHTML;
+ fromTile.innerHTML = tempHTML;
+ // Adjust classes
+ toTile.classList.remove('opacity-40', 'scale-75');
+ toTile.classList.add('scale-100', 'z-10', 'opacity-100');
+ fromTile.classList.add('opacity-40', 'scale-75');
+ fromTile.classList.remove('scale-100', 'z-10');
+ // Fade in swapped tiles
+ fromTile.style.opacity = '1';
+ toTile.style.opacity = '1';
+ }, 300); // Match with transition duration
+}
+</script>
+</div>
+
+
+<footer class="bg-white">
+  <section class="fade-in bg-primary-color rounded-3xl my-10 py-20 px-8 text-center" style="animation-delay: 0.4s;">
+<div class="flex flex-col items-center justify-center gap-6 max-w-3xl mx-auto">
+<h2 class="text-text-primary text-4xl font-bold leading-tight tracking-tight">
+                    Ready to Prioritize Your Mental Health?
+                  </h2>
+<p class="text-text-secondary text-lg font-normal leading-relaxed">
+                    Join MindNest today and take the first step towards a healthier, happier you.
+                  </p>
+<button class="flex min-w-[180px] items-center justify-center rounded-full h-14 px-8 bg-oklch(39.5%_0.095_152.55) text-white text-lg font-semibold bg-teal-600 transition-all duration-300 soft-shadow transform hover:scale-105">
+<span class="truncate"><a href="IMPACT.html">GET STARTED</a></span>
+</button>
+</div>
+</section>
+<div class="max-w-6xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col items-center gap-8">
+<div class="flex flex-wrap justify-center gap-x-8 gap-y-4">
+<a class="text-text-secondary hover:text-accent-color text-base font-medium transition-colors" href="TERMS N CONDITIONS.html">Privacy Policy</a>
+<a class="text-text-secondary hover:text-accent-color text-base font-medium transition-colors" href="TERMS N CONDITIONS.html">Terms of Service</a>
+<a class="text-text-secondary hover:text-accent-color text-base font-medium transition-colors" href="CONTACT.html">Contact Us</a>
+
+</div>
+<p class="text-text-secondary text-base font-normal">© 2025 MindNest. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</div>
+</div>
+
+</body>
+</html>

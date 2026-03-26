@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<title>MindNest</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #92e3a9;
+        --secondary-color: #f0fdf4;
+      }
+      body {
+        font-family: "Poppins", sans-serif;
+      }
+      .soft-glow {
+        box-shadow: 0 0 20px 5px rgba(146, 227, 169, 0.5);
+      }
+      .fade-in {
+        animation: fadeInAnimation 1s ease-in-out forwards;
+      }
+      @keyframes fadeInAnimation {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+</head>
+<body class="bg-white text-slate-800" style="font-family: Poppins, sans-serif">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-[var(--secondary-color)] group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap px-10 py-4">
+<div class="flex items-center gap-4 text-slate-900">
+<div class="h-8 w-8 text-[var(--primary-color)]">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold leading-tight tracking-tight">
+              MindNest
+            </h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-sm font-medium leading-normal text-slate-600 transition-colors hover:text-slate-900" href="#">Home</a>
+<a class="text-sm font-medium leading-normal text-slate-600 transition-colors hover:text-slate-900" href="#">About</a>
+<a class="text-sm font-medium leading-normal text-slate-600 transition-colors hover:text-slate-900" href="#">Services</a>
+<a class="text-sm font-medium leading-normal text-slate-600 transition-colors hover:text-slate-900" href="#">Resources</a>
+<a class="text-sm font-medium leading-normal text-slate-600 transition-colors hover:text-slate-900" href="#">Contact</a>
+</div>
+<div class="flex gap-2">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-6 bg-white text-slate-800 text-sm font-semibold leading-normal tracking-wide shadow-sm transition-all hover:bg-slate-50">
+<span class="truncate">Login</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-6 bg-[var(--primary-color)] text-white text-sm font-semibold leading-normal tracking-wide shadow-sm transition-all hover:opacity-90">
+<span class="truncate">Sign Up</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex flex-1 flex-col items-center py-5">
+<div class="layout-content-container flex w-full max-w-[960px] flex-1 flex-col gap-12">
+<section class="fade-in text-center">
+<div class="flex min-h-[480px] flex-col items-center justify-center gap-6 rounded-3xl p-4">
+<div class="flex flex-col gap-4">
+<h1 class="text-5xl font-bold leading-tight tracking-tighter text-slate-900">
+                    Your Mental Wellness, Our Priority
+                  </h1>
+<p class="mx-auto max-w-xl text-base font-normal leading-relaxed text-slate-600">
+                    MindNest provides comprehensive mental health support
+                    tailored for students, offering resources and guidance to
+                    navigate academic and personal challenges.
+                  </p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-8 bg-[var(--primary-color)] text-white text-base font-semibold leading-normal tracking-wide shadow-lg shadow-green-200 transition-all hover:opacity-90">
+<span class="truncate">Explore Services</span>
+</button>
+</div>
+</section>
+<section class="fade-in" style="animation-delay: 0.2s">
+<h2 class="mb-6 px-4 text-2xl font-bold leading-tight tracking-tight text-slate-900">
+                Prototype/Demo
+              </h2>
+<div class="grid grid-cols-3 gap-6 p-4">
+<div class="flex flex-col gap-3">
+<div class="soft-glow w-full aspect-[10/21] rounded-3xl bg-cover bg-center bg-no-repeat transition-transform duration-300 ease-in-out hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAIf5tS9SWmWOrf82rpMDHKMM0JRix-3MSrGntj-ozQKR0K1fLTPaKp3tubAokzI8f_3rp98c6Om6ksI_XmBHtsp1KUwqKmQ5AP4xVeWkejDq_mdfZDoYpY3VPdeWrjj5Qj0MUk_6Jtb7xWYMZ5MeuZpAPAAxLsGX97M_-BwMsW9U28JT02fqaMkbSs2eiSieUTejQa7oIRkcsLon8l7Z9fFprtQIBjMxKVKj35U4EK_zJAPl4Mm7KPk_CLQlx1XSBm2EBsIFuqog");'></div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="soft-glow w-full aspect-[10/21] rounded-3xl bg-cover bg-center bg-no-repeat transition-transform duration-300 ease-in-out hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAmYlQVSw8S1y0fU-K1WUO2kibubYKqY0lzTtqKrGk6vun8XqwslkMG2OlHxdLnIzJy_k6ya97FnIgrKFRkJ2AdeE_003M2LhBs5S7zRxbleU8mXoGYVCHdifsziDW50vykfholuzOaLa2lzToXCYu3eUTnyN6S1S5LL7GRYAjzHB7itfp09LyoA4oHbnhuDWto2Vgl-2tEkSaORhUarVf7tEXzpROe8gvVNsx06bzoGVdwiL3gvkmXhbt3-D0DkxiwuKYY7N4D1A");'></div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="soft-glow w-full aspect-[10/21] rounded-3xl bg-cover bg-center bg-no-repeat transition-transform duration-300 ease-in-out hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBJXt9cfym0AvTeS4zhDdu03MtLs1RN6tbQbrdf_Om_T63RVRLm2ltNfpKgjkUUf8xZFauKywj7-Wa-avh4KctQCyjrCZB8ZNEht_SyieROz3JvcCCNeL_Izv0bUXs3xGplDKerOtUknTOPMP-v10P1XhzdzABj6bT_vVP1E6NzzlZGx9o1PAFs8OTrb-FUAHfmaphlIjmFDif6ZxKhtXxwSiSALPYjf0HxqpoD1lFjcOMkI8c8ezmRvVMWQvXV_lklIz83hpkEwA");'></div>
+</div>
+</div>
+</section>
+<section class="fade-in px-4 py-10" style="animation-delay: 0.4s">
+<div class="mb-10 text-center">
+<h2 class="text-4xl font-bold leading-tight tracking-tighter text-slate-900">
+                  Comprehensive Support for Your Well-being
+                </h2>
+<p class="mx-auto mt-4 max-w-2xl text-base font-normal leading-relaxed text-slate-600">
+                  MindNest offers a range of features designed to support your
+                  mental health journey, from personalized resources to community
+                  engagement.
+                </p>
+</div>
+<div class="grid grid-cols-3 gap-6">
+<div class="flex flex-col gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all hover:shadow-lg">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-green-100 text-green-600">
+<svg fill="currentColor" height="28" viewBox="0 0 256 256" width="28" xmlns="http://www.w3.org/2000/svg">
+<path d="M178,32c-20.65,0-38.73,8.88-50,23.89C116.73,40.88,98.65,32,78,32A62.07,62.07,0,0,0,16,94c0,70,103.79,126.66,108.21,129a8,8,0,0,0,7.58,0C136.21,220.66,240,164,240,94A62.07,62.07,0,0,0,178,32ZM128,206.8C109.74,196.16,32,147.69,32,94A46.06,46.06,0,0,1,78,48c19.45,0,35.78,10.36,42.6,27a8,8,0,0,0,14.8,0c6.82-16.67,23.15-27,42.6-27a46.06,46.06,0,0,1,46,46C224,147.61,146.24,196.15,128,206.8Z"></path>
+</svg>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-semibold leading-tight">
+                      Personalized Resources
+                    </h3>
+<p class="text-sm font-normal leading-normal text-slate-600">
+                      Access tailored content and tools based on your needs and
+                      preferences.
+                    </p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all hover:shadow-lg">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-green-100 text-green-600">
+<svg fill="currentColor" height="28" viewBox="0 0 256 256" width="28" xmlns="http://www.w3.org/2000/svg">
+<path d="M117.25,157.92a60,60,0,1,0-66.5,0A95.83,95.83,0,0,0,3.53,195.63a8,8,0,1,0,13.4,8.74,80,80,0,0,1,134.14,0,8,8,0,0,0,13.4-8.74A95.83,95.83,0,0,0,117.25,157.92ZM40,108a44,44,0,1,1,44,44A44.05,44.05,0,0,1,40,108Zm210.14,98.7a8,8,0,0,1-11.07-2.33A79.83,79.83,0,0,0,172,168a8,8,0,0,1,0-16,44,44,0,1,0-16.34-84.87,8,8,0,1,1-5.94-14.85,60,60,0,0,1,55.53,105.64,95.83,95.83,0,0,1,47.22,37.71A8,8,0,0,1,250.14,206.7Z"></path>
+</svg>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-semibold leading-tight">
+                      Community Support
+                    </h3>
+<p class="text-sm font-normal leading-normal text-slate-600">
+                      Connect with peers and professionals in a supportive
+                      community.
+                    </p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all hover:shadow-lg">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-green-100 text-green-600">
+<svg fill="currentColor" height="28" viewBox="0 0 256 256" width="28" xmlns="http://www.w3.org/2000/svg">
+<path d="M208,40H48A16,16,0,0,0,32,56v58.78c0,89.61,75.82,119.34,91,124.39a15.53,15.53,0,0,0,10,0c15.2-5.05,91-34.78,91-124.39V56A16,16,0,0,0,208,40Zm0,74.79c0,78.42-66.35,104.62-80,109.18-13.53-4.51-80-30.69-80-109.18V56H208ZM82.34,141.66a8,8,0,0,1,11.32-11.32L112,148.68l50.34-50.34a8,8,0,0,1,11.32,11.32l-56,56a8,8,0,0,1-11.32,0Z"></path>
+</svg>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-semibold leading-tight">
+                      Confidentiality &amp; Security
+                    </h3>
+<p class="text-sm font-normal leading-normal text-slate-600">
+                      Your privacy is our priority. We ensure a safe and secure
+                      environment.
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<section class="fade-in py-20 text-center" style="animation-delay: 0.6s">
+<div class="flex flex-col items-center gap-6">
+<h2 class="text-4xl font-bold leading-tight tracking-tighter text-slate-900">
+                  Ready to Prioritize Your Mental Health?
+                </h2>
+<p class="mx-auto max-w-xl text-base font-normal leading-relaxed text-slate-600">
+                  Join MindNest today and take the first step towards a
+                  healthier, happier you.
+                </p>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-8 bg-[var(--primary-color)] text-white text-base font-semibold leading-normal tracking-wide shadow-lg shadow-green-200 transition-all hover:opacity-90">
+<span class="truncate">Get Started</span>
+</button>
+</div>
+</section>
+</div>
+</main>
+<footer class="w-full border-t border-slate-200">
+<div class="mx-auto max-w-6xl px-5 py-10">
+<div class="flex flex-col items-center gap-6 text-center">
+<div class="flex flex-wrap items-center justify-center gap-6">
+<a class="min-w-40 text-sm font-normal leading-normal text-slate-600 transition-colors hover:text-slate-900" href="#">Privacy Policy</a>
+<a class="min-w-40 text-sm font-normal leading-normal text-slate-600 transition-colors hover:text-slate-900" href="#">Terms of Service</a>
+<a class="min-w-40 text-sm font-normal leading-normal text-slate-600 transition-colors hover:text-slate-900" href="#">Contact Us</a>
+</div>
+<p class="text-sm font-normal leading-normal text-slate-600">
+                © 2023 MindNest. All rights reserved.
+              </p>
+</div>
+</div>
+</footer>
+</div>
+</div>
+
+</body></html>

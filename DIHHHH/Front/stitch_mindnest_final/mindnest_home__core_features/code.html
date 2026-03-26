@@ -1,0 +1,176 @@
+<html><head>
+<meta charset="utf-8"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>MindNest - Mental Wellness for Students</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #e0f2f1;
+        --secondary-color: #b2dfdb;
+        --accent-color: #80cbc4;
+        --text-primary: #37474f;
+        --text-secondary: #546e7a;
+        --bg-color: #f7fafc;
+      }
+      body {
+        font-family: 'Poppins', sans-serif;
+      }
+      .fade-in {
+        animation: fadeIn 1s ease-in-out;
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+</head>
+<body class="bg-bg-color text-text-primary">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden group/design-root">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap px-12 py-5 bg-white shadow-sm">
+<div class="flex items-center gap-3 text-text-primary">
+<div class="w-8 h-8 text-accent-color">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-text-primary text-2xl font-bold tracking-tight">MindNest</h2>
+</div>
+<div class="flex flex-1 justify-end items-center gap-8">
+<nav class="flex items-center gap-6">
+<a class="text-text-secondary hover:text-accent-color text-base font-medium transition-colors" href="#">Home</a>
+<a class="text-text-secondary hover:text-accent-color text-base font-medium transition-colors" href="#">About</a>
+<a class="text-text-secondary hover:text-accent-color text-base font-medium transition-colors" href="#">Services</a>
+<a class="text-text-secondary hover:text-accent-color text-base font-medium transition-colors" href="#">Resources</a>
+<a class="text-text-secondary hover:text-accent-color text-base font-medium transition-colors" href="#">Contact</a>
+</nav>
+<div class="flex gap-3">
+<button class="flex min-w-[90px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-11 px-6 bg-transparent border-2 border-secondary-color text-text-primary text-sm font-bold tracking-wide hover:bg-primary-color transition-all duration-300">
+<span class="truncate">Login</span>
+</button>
+<button class="flex min-w-[90px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-11 px-6 bg-accent-color text-white text-sm font-bold tracking-wide hover:opacity-90 transition-opacity duration-300 shadow-lg shadow-accent-color/20">
+<span class="truncate">Sign Up</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex flex-1 justify-center py-10 px-4 sm:px-6 lg:px-8">
+<div class="layout-content-container flex flex-col max-w-6xl flex-1">
+<section class="fade-in @container">
+<div class="w-full">
+<div class="flex min-h-[520px] flex-col gap-8 rounded-3xl bg-cover bg-center bg-no-repeat items-center justify-center p-8 text-center" style='background-image: linear-gradient(to top, rgba(224, 242, 241, 0.8), rgba(224, 242, 241, 0) 50%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDVpEkOeBcW2vrfe36eYThvDqCkYb6APXSZIDpXIs5RpirVK4Km6tKnH58sXSINuu66G_kXy3wpF2qH-MHZC8nKUmpMvd8zdCiNil88JSyVDC2qhh8r3Mn3Q8it8cOWRsUiJp-EWTvNknAyLm8HHHEG3jzdQ3slurtMEBWcQSl0h-SIDS_RVMBQTQyaPZMJ2_PeVVkiD9WFLobf-nfz08CltYx4U1LIdmzEL8mZzv27nDZ7xwJQLTWAbW_UOw5vZKM49nHpmsznug");'>
+<div class="flex flex-col gap-4 max-w-3xl">
+<h1 class="text-text-primary text-5xl font-bold leading-tight tracking-tight @[480px]:text-6xl">
+                      Your Mental Wellness, Our Priority
+                    </h1>
+<p class="text-text-secondary text-lg font-normal leading-relaxed @[480px]:text-xl">
+                      MindNest provides confidential and personalized mental health support for students, ensuring a safe space for your well-being.
+                    </p>
+</div>
+<button class="flex min-w-[120px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 px-8 bg-accent-color text-white text-base font-bold tracking-wide hover:opacity-90 transition-opacity duration-300 shadow-xl shadow-accent-color/30">
+<span class="truncate">Explore Services</span>
+</button>
+</div>
+</div>
+</section>
+<section class="py-20 fade-in" style="animation-delay: 0.2s;">
+<h2 class="text-text-primary text-4xl font-bold leading-tight tracking-tight text-center mb-12">Core Features</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="flex flex-col gap-4 rounded-3xl border border-transparent bg-white p-6 text-center items-center shadow-lg shadow-gray-200/50 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+<div class="w-16 h-16 rounded-full bg-primary-color flex items-center justify-center text-accent-color mb-4">
+<span class="material-symbols-outlined text-4xl">smart_toy</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-text-primary text-xl font-semibold leading-tight">AI Chatbot</h3>
+<p class="text-text-secondary text-base font-normal leading-relaxed">Immediate support &amp; coping strategies</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-3xl border border-transparent bg-white p-6 text-center items-center shadow-lg shadow-gray-200/50 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+<div class="w-16 h-16 rounded-full bg-primary-color flex items-center justify-center text-accent-color mb-4">
+<span class="material-symbols-outlined text-4xl">lock</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-text-primary text-xl font-semibold leading-tight">Confidential Booking</h3>
+<p class="text-text-secondary text-base font-normal leading-relaxed">Anonymous counselling appointments</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-3xl border border-transparent bg-white p-6 text-center items-center shadow-lg shadow-gray-200/50 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+<div class="w-16 h-16 rounded-full bg-primary-color flex items-center justify-center text-accent-color mb-4">
+<span class="material-symbols-outlined text-4xl">self_improvement</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-text-primary text-xl font-semibold leading-tight">Wellness Hub</h3>
+<p class="text-text-secondary text-base font-normal leading-relaxed">Relaxation audios, multilingual guides</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-3xl border border-transparent bg-white p-6 text-center items-center shadow-lg shadow-gray-200/50 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+<div class="w-16 h-16 rounded-full bg-primary-color flex items-center justify-center text-accent-color mb-4">
+<span class="material-symbols-outlined text-4xl">groups</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-text-primary text-xl font-semibold leading-tight">Peer Forum</h3>
+<p class="text-text-secondary text-base font-normal leading-relaxed">Safe moderated student community</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-3xl border border-transparent bg-white p-6 text-center items-center shadow-lg shadow-gray-200/50 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+<div class="w-16 h-16 rounded-full bg-primary-color flex items-center justify-center text-accent-color mb-4">
+<span class="material-symbols-outlined text-4xl">analytics</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-text-primary text-xl font-semibold leading-tight">Admin Dashboard</h3>
+<p class="text-text-secondary text-base font-normal leading-relaxed">Anonymized mental health insights</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-3xl border border-transparent bg-white p-6 text-center items-center shadow-lg shadow-gray-200/50 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+<div class="w-16 h-16 rounded-full bg-primary-color flex items-center justify-center text-accent-color mb-4">
+<span class="material-symbols-outlined text-4xl">favorite</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-text-primary text-xl font-semibold leading-tight">Healing Space</h3>
+<p class="text-text-secondary text-base font-normal leading-relaxed">A place for peace and self-care</p>
+</div>
+</div>
+</div>
+</section>
+<section class="fade-in bg-primary-color rounded-3xl my-10 py-20 px-8 text-center" style="animation-delay: 0.4s;">
+<div class="flex flex-col items-center justify-center gap-6 max-w-3xl mx-auto">
+<h2 class="text-text-primary text-4xl font-bold leading-tight tracking-tight">
+                  Ready to Prioritize Your Mental Health?
+                </h2>
+<p class="text-text-secondary text-lg font-normal leading-relaxed">
+                  Join MindNest today and take the first step towards a healthier, happier you.
+                </p>
+<button class="flex min-w-[120px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 px-8 bg-accent-color text-white text-base font-bold tracking-wide hover:opacity-90 transition-opacity duration-300 shadow-xl shadow-accent-color/30 mt-4">
+<span class="truncate">Get Started</span>
+</button>
+</div>
+</section>
+</div>
+</main>
+<footer class="bg-white">
+<div class="max-w-6xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col items-center gap-8">
+<div class="flex flex-wrap justify-center gap-x-8 gap-y-4">
+<a class="text-text-secondary hover:text-accent-color text-base font-medium transition-colors" href="#">Privacy Policy</a>
+<a class="text-text-secondary hover:text-accent-color text-base font-medium transition-colors" href="#">Terms of Service</a>
+<a class="text-text-secondary hover:text-accent-color text-base font-medium transition-colors" href="#">Contact Us</a>
+<a class="text-text-secondary hover:text-accent-color text-base font-medium transition-colors" href="#">FAQ</a>
+</div>
+<p class="text-text-secondary text-base font-normal">© 2024 MindNest. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</div>
+</div>
+
+</body></html>

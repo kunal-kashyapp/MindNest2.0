@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Profile Dashboard | MindNest</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+</head>
+<body class="bg-slate-50 min-h-screen py-10">
+  <div class="max-w-3xl mx-auto bg-white shadow-xl rounded-lg p-8">
+    <div class="flex flex-col md:flex-row justify-between items-center mb-8 border-b pb-4">
+      <div>
+        <div class="flex items-center gap-4">
+          <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" class="w-16 h-16 rounded-full border-2 border-teal-400" alt="Profile Photo">
+          <div>
+            <h2 class="text-2xl font-bold text-gray-800" id="profile-name">User Name</h2>
+            <div class="text-teal-700 font-semibold mt-1" id="profile-role">Student</div>
+            <div class="text-gray-500 text-sm" id="profile-email">user@email.com</div>
+          </div>
+        </div>
+      </div>
+      <a href="appointment.html" class="mt-6 md:mt-0 bg-teal-500 text-white px-5 py-2 rounded-lg font-semibold shadow hover:bg-teal-600 transition">
+        Book New Session
+      </a>
+    </div>
+
+    <div class="mt-8">
+      <h3 class="text-xl font-semibold mb-4 text-gray-700">Upcoming Sessions</h3>
+      <div id="upcoming-sessions" class="space-y-3">
+        <!-- Upcoming sessions appear here -->
+      </div>
+    </div>
+    <div class="mt-10">
+      <h3 class="text-xl font-semibold mb-4 text-gray-700">Past Sessions</h3>
+      <div id="past-sessions" class="space-y-3">
+        <!-- Past sessions appear here -->
+      </div>
+    </div>
+    <div class="mt-10 text-right">
+      <a href="signup.html" class="text-sm text-gray-500 underline hover:text-red-500 transition">Logout</a>
+    </div>
+  </div>
+  <script>
+    // Demo: Fill with fixed data - in production, fill these from login/signup session
+    document.getElementById('profile-name').textContent = "Alex Sharma";
+    document.getElementById('profile-role').textContent = "Student";
+    document.getElementById('profile-email').textContent = "alex@student.edu";
+
+    let rawSessions = JSON.parse(localStorage.getItem("mindnest_sessions") || "[]");
+    let now = new Date();
+    let sessions = rawSessions.map(sess => {
+      let dateStr = sess.dateTime || "";
+      let sessionDate = dateStr ? new Date(dateStr.replace(/(\d{4}-\d{2}-\d{2}) (\d{1,2}:\d{2}) (AM|PM)/,
+        (_, d, t, ap) => `${d}T${ String(t.split(':')[0]%12 + (ap=='PM'?12:0)).padStart(2,'0') }:${t.split(':')[1]}:00`
+      )) : new Date();
+      return {
+        ...sess,
+        sessionDate,
+        type: sess.supportType || "Session",
+        timeLabel: sess.slotLabel || dateStr || "Unknown",
+        isUpcoming: sessionDate >= now
+      }
+    });
+
+    let upcomingHTML = "", pastHTML = "";
+    sessions.forEach(sess => {
+      let html = `
+        <div class="bg-slate-100 flex flex-col md:flex-row justify-between items-center rounded-md py-3 px-4">
+          <div>
+            <span class="font-semibold text-gray-800">${sess.type}</span><br>
+            <span class="text-gray-600">${sess.timeLabel}</span>
+          </div>
+          <span class="text-sm mt-2 md:mt-0 ${sess.isUpcoming ? "text-teal-600" : "text-gray-400"}">
+            ${sess.isUpcoming ? "Upcoming" : "Completed"}
+          </span>
+        </div>
+      `;
+      if(sess.isUpcoming) upcomingHTML += html;
+      else pastHTML += html;
+    });
+
+    document.getElementById('upcoming-sessions').innerHTML = upcomingHTML || `<p class="text-gray-400">No upcoming sessions.</p>`;
+    document.getElementById('past-sessions').innerHTML = pastHTML || `<p class="text-gray-400">No past sessions.</p>`;
+  </script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>MindNest - Mental Health Support for Students</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <style type="text/tailwindcss">
+    :root {
+      --teal-500: #14b8a6;
+      --lavender-500: #a78bfa;
+      --green-500: #84cc16;
+    }
+    body {
+      font-family: "Poppins", sans-serif;
+      animation: fadeIn 1s ease-in-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    .soft-shadow {
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+    }
+    /* Updated gradient for screenshot match */
+    .bg-gradient-soft {
+      background-image:
+       linear-gradient(120deg, #d3f8e2 0%, #e0f7f4 40%, #fceabb 100%);
+    }
+    .animate-blob {
+      animation: blob 7s infinite;
+    }
+    .animation-delay-2000 {
+      animation-delay: 2s;
+    }
+    .animation-delay-4000 {
+      animation-delay: 4s;
+    }
+    @keyframes blob {
+      0%   { transform: translate(0px, 0px) scale(1); }
+      33%  { transform: translate(30px, -50px) scale(1.1); }
+      66%  { transform: translate(-20px, 20px) scale(0.9); }
+      100% { transform: translate(0px, 0px) scale(1); }
+    }
+  </style>
+</head>
+<body class="bg-gradient-soft text-gray-800 flex flex-col min-h-screen">
+
+  <!-- Header -->
+  <header class="flex items-center justify-between px-10 py-5 bg-white/80 backdrop-blur-sm shadow-sm relative z-10">
+    <div class="flex items-center gap-3">
+      <img src="MindNest Logo without eext.png" alt="MindNest Logo" class="h-8 w-auto"/>
+      <h2 class="text-2xl font-bold" style="color:#0b4c4e">MindNest</h2>
+    </div>
+    <div>
+      <a href="map.html" target="_blank" rel="noopener noreferrer">
+        <button class="ml-4 bg-teal-500 hover:bg-teal-600 text-white font-semibold py-2 px-6 rounded-full shadow transition-all">
+          Find Centres on Map
+        </button>
+      </a>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="flex flex-col items-center justify-center flex-1 py-20 px-4 sm:px-6 lg:px-8 relative z-10">
+     <div class="flex flex-col items-center gap-8">
+    <h1 class="text-6xl md:text-8xl font-bold text-gray-800 tracking-tight drop-shadow-sm">MindNest</h1>
+    <p class="max-w-2xl text-lg md:text-xl text-gray-600">Because no student should suffer in silence.</p>
+    <!-- BOTH BUTTONS IN THE SAME ROW -->
+    <div class="flex flex-col sm:flex-row gap-4 mt-6">
+      <a href="login.html" 
+         class="flex min-w-[180px] items-center justify-center rounded-full h-14 px-8 bg-teal-500 text-white text-lg font-semibold hover:bg-teal-600 transition-all duration-300 soft-shadow transform hover:scale-105 focus:outline-none"
+         role="button" tabindex="0">
+        <span class="truncate">LOGIN</span>
+      </a>
+      <a href="signup.html" 
+          class="flex min-w-[180px] items-center justify-center rounded-full h-14 px-8 bg-teal-500 text-white text-lg font-semibold hover:bg-teal-600 transition-all duration-300 soft-shadow transform hover:scale-105 focus:outline-none"
+         role="button" tabindex="0">
+        <span class="truncate">SINGNUP</span>
+      </a>
+    </div>
+  </div>
+    
+    <!-- Features Section (bubbles/cards) -->
+    <div class="w-full max-w-5xl mx-auto mt-16 flex flex-wrap gap-6 justify-center">
+      <!-- AI-driven chat assistant -->
+      <div class="flex flex-col items-center bg-white/90 rounded-2xl shadow-lg p-6 w-80 min-h-56 border-t-4 border-[#14b8a6] hover:shadow-2xl hover:scale-105 focus:shadow-2xl focus:scale-105 transition duration-300">
+        <span class="text-4xl mb-3">🤖</span>
+        <h3 class="font-semibold text-lg mb-2 text-[#0b4c4e]">AI Chat Assistant</h3>
+        <p class="text-gray-600 text-center">Real-time, personalized coping strategies and direction to professional help.</p>
+      </div>
+      <!-- Confidential booking system -->
+      <div class="flex flex-col items-center bg-white/90 rounded-2xl shadow-lg p-6 w-80 min-h-56 border-t-4 border-[#14b8a6] hover:shadow-2xl hover:scale-105 focus:shadow-2xl focus:scale-105 transition duration-300">
+        <span class="text-4xl mb-3">🔒</span>
+        <h3 class="font-semibold text-lg mb-2 text-[#0b4c4e]">Stigma-Free Booking</h3>
+        <p class="text-gray-600 text-center">Confidential, stigma-free appointment scheduling with campus counsellors or helplines.</p>
+      </div>
+      <!-- Psychoeducational hub -->
+      <div class="flex flex-col items-center bg-white/90 rounded-2xl shadow-lg p-6 w-80 min-h-56 border-t-4 border-[#14b8a6] hover:shadow-2xl hover:scale-105 focus:shadow-2xl focus:scale-105 transition duration-300">
+        <span class="text-4xl mb-3">📚</span>
+        <h3 class="font-semibold text-lg mb-2 text-[#0b4c4e]">Resource Hub</h3>
+        <p class="text-gray-600 text-center">Videos, relaxation audios, and guides in multiple languages for student wellness.</p>
+      </div>
+      <!-- Admin dashboard -->
+      <div class="flex flex-col items-center bg-white/90 rounded-2xl shadow-lg p-6 w-80 min-h-56 border-t-4 border-[#14b8a6] hover:shadow-2xl hover:scale-105 focus:shadow-2xl focus:scale-105 transition duration-300">
+        <span class="text-4xl mb-3">📊</span>
+        <h3 class="font-semibold text-lg mb-2 text-[#0b4c4e]">Admin Dashboard</h3>
+        <p class="text-gray-600 text-center">Institutional insights from anonymized data trends for targeted well-being interventions.</p>
+      </div>
+      <!-- End-to-end encrypted -->
+      <div class="flex flex-col items-center bg-white/90 rounded-2xl shadow-lg p-6 w-80 min-h-56 border-t-4 border-[#14b8a6] hover:shadow-2xl hover:scale-105 focus:shadow-2xl focus:scale-105 transition duration-300">
+        <span class="text-4xl mb-3">🛡️</span>
+        <h3 class="font-semibold text-lg mb-2 text-[#0b4c4e]">End-to-End Encryption</h3>
+        <p class="text-gray-600 text-center">Strict user privacy & security ensured with full encryption.</p>
+      </div>
+      <!-- Innovation & Uniqueness -->
+      <div class="flex flex-col items-center bg-white/90 rounded-2xl shadow-lg p-6 w-80 min-h-56 border-t-4 border-[#a78bfa] hover:shadow-2xl hover:scale-105 focus:shadow-2xl focus:scale-105 transition duration-300">
+        <span class="text-4xl mb-3">💡</span>
+        <h3 class="font-semibold text-lg mb-2 text-[#0b4c4e]">Innovation</h3>
+        <ul class="text-gray-600 text-left list-disc list-inside">
+          <li>24/7 AI chatbot for instant self-help</li>
+          <li>Confidential appointment booking</li>
+          <li>Multilingual wellness resource hub</li>
+          <li>Moderated peer support forum</li>
+          <li>Admin dashboard & analytics</li>
+        </ul>
+      </div>
+    </div>
+    <!-- End Features Section -->
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 bg-white/30 relative z-10">
+    <div class="container mx-auto px-4">
+      <div class="flex flex-col sm:flex-row justify-center items-center gap-6 mb-4">
+        <a class="text-gray-500 hover:text-teal-500 transition-colors duration-300" href="#">Privacy Policy</a>
+        <a class="text-gray-500 hover:text-teal-500 transition-colors duration-300" href="#">Terms of Service</a>
+        <a class="text-gray-500 hover:text-teal-500 transition-colors duration-300" href="#">Contact Us</a>
+      </div>
+      <p class="text-gray-500 text-sm">© 2024 MindNest. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

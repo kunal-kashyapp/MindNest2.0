@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<title>MindNest - Mental Health Support for Students</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --teal-500: #14b8a6;
+        --lavender-500: #a78bfa;
+        --green-500: #84cc16;
+      }
+      body {
+        font-family: "Poppins", sans-serif;
+        animation: fadeIn 1s ease-in-out;
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+      .soft-shadow {
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+      }
+      .bg-gradient-soft {
+        background-image: linear-gradient(135deg, #a8e6cf, #dcedc1, #ffd3b6);
+      }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen">
+<div class="relative w-full overflow-x-hidden flex-1">
+<div class="absolute top-0 left-0 w-full h-full bg-gradient-soft opacity-50 z-0">
+<div class="absolute -top-40 -left-40 w-96 h-96 bg-teal-200 rounded-full mix-blend-multiply filter blur-xl opacity-40 animate-blob"></div>
+<div class="absolute -bottom-40 -right-40 w-96 h-96 bg-lavender-200 rounded-full mix-blend-multiply filter blur-xl opacity-40 animate-blob animation-delay-2000"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-green-200 rounded-full mix-blend-multiply filter blur-xl opacity-40 animate-blob animation-delay-4000"></div>
+</div>
+<div class="relative z-10 flex h-full flex-col">
+<header class="flex items-center justify-between px-10 py-5 bg-white/80 backdrop-blur-sm sticky top-0 shadow-sm">
+<div class="flex items-center gap-3">
+<svg class="h-8 w-8 text-teal-500" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+<h2 class="text-2xl font-bold text-gray-800">MindNest</h2>
+</div>
+
+<div>
+</div>
+</header>
+<main class="relative flex flex-col items-center justify-center py-20 px-4 sm:px-6 lg:px-8 bg-gradient-soft bg-opacity-50">
+  <div class="w-full max-w-4xl text-center relative z-10"></div>
+<div class="flex flex-col items-center gap-8">
+<div class="flex flex-col items-center gap-8">
+<h1 class="text-6xl md:text-8xl font-bold text-gray-800 tracking-tight drop-shadow-sm">MindNest</h1>
+<p class="max-w-2xl text-lg md:text-xl text-gray-600">Because no student should suffer in silence.</p>
+<div class="flex flex-col sm:flex-row gap-4 mt-6">
+<button class="flex min-w-[180px] items-center justify-center rounded-full h-14 px-8 bg-teal-500 text-white text-lg font-semibold hover:bg-teal-600 transition-all duration-300 soft-shadow transform hover:scale-105">
+<span class="truncate">LOGIN</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<footer class="bg-white/50 text-center py-8 mt-auto relative z-20">
+<div class="container mx-auto px-4">
+<div class="flex flex-col sm:flex-row justify-center items-center gap-6 mb-4">
+<a class="text-gray-500 hover:text-teal-500 transition-colors duration-300" href="#">Privacy Policy</a>
+<a class="text-gray-500 hover:text-teal-500 transition-colors duration-300" href="#">Terms of Service</a>
+<a class="text-gray-500 hover:text-teal-500 transition-colors duration-300" href="#">Contact Us</a>
+</div>
+<p class="text-gray-500 text-sm">© 2024 MindNest. All rights reserved.</p>
+</div>
+</footer>
+</div>
+</div>
+<style>
+      .animate-blob {
+        animation: blob 7s infinite;
+      }
+      .animation-delay-2000 {
+        animation-delay: 2s;
+      }
+      .animation-delay-4000 {
+        animation-delay: 4s;
+      }
+      @keyframes blob {
+        0% {
+          transform: translate(0px, 0px) scale(1);
+        }
+        33% {
+          transform: translate(30px, -50px) scale(1.1);
+        }
+        66% {
+          transform: translate(-20px, 20px) scale(0.9);
+        }
+        100% {
+          transform: translate(0px, 0px) scale(1);
+        }
+      }
+    </style>
+
+</body></html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MindNest | Book Support Appointment</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { font-family: 'Segoe UI', Arial, sans-serif; background: #f7fafc; margin:0; padding:0; }
+    .container { max-width: 470px; margin: 60px auto; background: #fff; border-radius: 8px; box-shadow: 0 3px 14px rgba(0,0,0,0.13); padding: 2em; }
+    h2 { color: #062C40; margin-bottom: 0.7em;}
+    label { display: block; font-weight: 500; margin-top: 1em; color: #223651; }
+    .desc { font-size: 0.91em; color: #737373; }
+    input, select, textarea { width: 100%; padding: 0.7em 0.6em; margin-top: 0.25em; margin-bottom: 0.3em; border: 1px solid #B5C1CD; border-radius: 5px; background: #f8fafb;}
+    textarea { resize: vertical; min-height: 48px;}
+    .row { display: flex; gap: 0.8em; }
+    .row > * { flex: 1; }
+    .opt { font-size: 0.92em; color: #7b8ca4; margin-bottom: 0.1em; }
+    .privacy { font-size: 0.97em; color: #258B6C; border-top: 1px solid #eee; margin-top: 1.1em; padding-top: 0.7em;}
+    .info { font-size: 0.95em; color: #1361A0; margin-top:0.6em;}
+    .button { background: #41b584; color: #fff; border: none; border-radius: 5px; padding: 0.8em 0; font-size: 1em; width: 100%; cursor: pointer; margin-top: 1.2em;}
+    .button:hover { background: #2e8d6f; }
+    .booking-id { background: #f0fdf6; color: #1e5d47; padding: 0.6em 0.9em; border-radius: 4px; margin-top:1em;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Book a Support Appointment</h2>
+    <form id="mindnest-form" autocomplete="off">
+      <label for="rollNo">Student ID / Roll Number <span style="color:#ef4444;">*</span></label>
+      <input type="text" id="rollNo" name="rollNo" required maxlength="24" pattern="^[A-Za-z0-9\-]+$" placeholder="e.g., BEN123456" />
+      <span class="opt">Preferred Name </span>
+      <input type="text" id="name" name="name" maxlength="32" placeholder="How should we address you?"/>
+      <div class="row">
+        <div>
+          <span class="opt">Email </span>
+          <input type="email" id="email" name="email" maxlength="40" placeholder="For confirmation only"/>
+        </div>
+        <div>
+          <span class="opt">Phone</span>
+          <input type="tel" id="phone" name="phone" maxlength="15" pattern="^[0-9\-\+ ]{7,15}$" placeholder="For reminders"/>
+        </div>
+      </div>
+      <label for="supportType">Select Support Type <span style="color:#ef4444;">*</span></label>
+      <select id="supportType" name="supportType" required>
+        <option value="">-- Select --</option>
+        <option>Counselor Appointment</option>
+        <option>Helpline Call-back</option>
+        <option>Peer Support Session</option>
+      </select>
+      <label>Preferred Mode <span style="color:#ef4444;">*</span></label>
+      <div class="row" style="margin-bottom:0;">
+        <select id="mode" name="mode" required>
+          <option value="">Mode</option>
+          <option>In-person</option>
+          <option>Video Call</option>
+          <option>Chat</option>
+        </select>
+        <select id="language" name="language" required>
+          <option value="">Language</option>
+          <option>English</option>
+          <option>Hindi</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <label for="slot">Select Date &amp; Time Slot <span style="color:#ef4444;">*</span></label>
+      <select id="slot" name="slot" required>
+        <option value="">Fetching available slots...</option>
+      </select>
+      <label for="note">Optional Notes <span class="desc">(Confidential, visible only to your counselor)</span></label>
+      <textarea id="note" name="note" maxlength="260" placeholder="Anything you'd like your counselor to know in advance?"></textarea>
+      
+      <div style="margin-top:0.2em;">
+        <label class="opt">
+          <input type="checkbox" id="anonymous" name="anonymous"/>
+          Book anonymously (if allowed by institution)
+        </label>
+      </div>
+      <div class="privacy">
+        Your details are confidential and visible only to your assigned counselor. <br>No data will ever be shared with peers or faculty.
+      </div>
+      
+      <button type="submit" class="button">Book Appointment</button>
+    </form>
+    <div id="result"></div>
+    <div style="margin-top:25px;text-align:center;">
+      <a href="dashboard.html" style="color:#41b584;font-weight:bold;text-decoration:underline;">Go to Profile Dashboard</a>
+    </div>
+  </div>
+  <script>
+    async function loadSlots() {
+      const slotSel = document.getElementById('slot');
+      slotSel.innerHTML = "<option>Loading...</option>";
+      // Sample times
+      let slots = [
+        { id:"slot1", value:"2025-09-20 10:00 AM" },
+        { id:"slot2", value:"2025-09-20 12:30 PM" },
+        { id:"slot3", value:"2025-09-21 03:30 PM" }
+      ];
+      slotSel.innerHTML = "<option value=''>Select date/time</option>";
+      slots.forEach(({id,value})=>{
+        let opt = document.createElement('option');
+        opt.value = id;
+        opt.innerText = value;
+        slotSel.appendChild(opt);
+      });
+    }
+    loadSlots();
+
+    function generateBookingId() {
+      return 'MN-' + Math.random().toString(36).substr(2,5).toUpperCase() + '-' + Date.now().toString().substr(-5);
+    }
+
+    document.getElementById('mindnest-form').onsubmit = async function(e) {
+      e.preventDefault();
+      let fd = new FormData(this);
+      if(document.getElementById('anonymous').checked){
+        fd.set('rollNo','(Anonymous)');
+      }
+      let sessionObj = {};
+      for (let [key, val] of fd.entries()) sessionObj[key] = val;
+      let slotSel = document.getElementById('slot');
+      let slotLabel = slotSel.options[slotSel.selectedIndex].text;
+      sessionObj["slotLabel"] = slotLabel;
+      // Extract ISO date from label for sorting (assumes format "YYYY-MM-DD HH:MM AM")
+      let dtParts = slotLabel.match(/\d{4}-\d{2}-\d{2} \d{1,2}:\d{2} (?:AM|PM)/);
+      sessionObj["dateTime"] = dtParts ? dtParts[0] : "";
+      sessionObj["createdAt"] = (new Date()).toISOString();
+      // Save all sessions to localStorage
+      let allSessions = JSON.parse(localStorage.getItem("mindnest_sessions") || "[]");
+      allSessions.push(sessionObj);
+      localStorage.setItem("mindnest_sessions", JSON.stringify(allSessions));
+      let bookingId = generateBookingId();
+      document.getElementById('result').innerHTML =
+         `<div class="booking-id">
+           <strong>Booking Confirmed!</strong><br>
+           Your Booking ID: <b>${bookingId}</b><br>
+           (Use this ID to check your status. No personal info exposed.)
+         </div>`;
+      this.reset();
+    }
+  </script>
+</body>
+</html>

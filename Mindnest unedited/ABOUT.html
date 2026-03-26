@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>MindNest - Your Sanctuary for Mental Wellness</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <style type="text/tailwindcss">
+    :root {
+      --primary-color: #A0EADE;
+      --secondary-color: #F0FDF4;
+      --text-primary: #1F2937;
+      --text-secondary: #4B5563;
+      --accent-color: #2DD4BF;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+    .fade-in {
+      animation: fadeIn 1s ease-in-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+  <link rel="icon" href="data:image/x-icon;base64," type="image/x-icon"/>
+</head>
+<body class="bg-[var(--secondary-color)] text-[var(--text-primary)] min-h-screen">
+  <div class="relative flex flex-col min-h-screen w-full overflow-x-hidden">
+    <!-- HEADER -->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-lg">
+      <div class="container mx-auto flex items-center justify-between px-6 py-4">
+        <!-- Logo & Brand Name -->
+        <div class="flex items-center gap-2 flex-shrink-0">
+          <img src="MindNest Logo (1).png" alt="MindNest Logo" class="h-8 w-auto"/>
+          <a href="HOME.html" class="text-2xl font-bold" style="color:#227477">MindNest</a>
+        </div>
+        <!-- Right Centered Nav + Sign Up -->
+        <div class="flex flex-1 justify-end items-center">
+          <nav class="hidden md:flex items-center gap-8 mr-8">
+            <a href="HOME.html" class="text-[var(--text-secondary)] hover:text-[var(--text-primary)] text-base font-medium transition-colors">Home</a>
+            <a href="ABOUT.html">About</a>
+            <a href="IMPACT.html" class="text-[var(--text-secondary)] hover:text-[var(--text-primary)] text-base font-medium transition-colors">Services</a>
+            <a href="Resource_hub.html" class="text-[var(--text-secondary)] hover:text-[var(--text-primary)] text-base font-medium transition-colors">Resources</a>
+            <a href="CONTACT.html" class="text-[var(--text-secondary)] hover:text-[var(--text-primary)] text-base font-medium transition-colors">Contact</a>
+          </nav>
+          <a href="profiledashboard.html"
+            class="flex min-w-[90px] items-center justify-center rounded-full h-11 px-6 bg-[var(--accent-color)] text-white text-sm font-semibold shadow-md hover:shadow-lg hover:brightness-105 transition-all">
+            Profile
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex flex-1 justify-center py-12 px-4 sm:px-6 lg:px-8">
+      <div class="container mx-auto">
+        <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20 fade-in">
+          <div class="w-full lg:w-1/2">
+            <div class="flex flex-col gap-6 text-center lg:text-left">
+              <h1 class="text-4xl font-bold leading-tight tracking-tight text-[var(--text-primary)] sm:text-5xl lg:text-6xl">
+                Your Sanctuary for Mental Wellness
+              </h1>
+              <p class="text-lg text-[var(--text-secondary)] max-w-xl mx-auto lg:mx-0">
+                MindNest is a safe, stigma-free digital platform offering AI-guided support, confidential counselling, and peer connections.
+              </p>
+              <div class="mt-4 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                <a href="IMPACT.html" class="flex min-w-[160px] items-center justify-center rounded-full h-12 px-8 bg-[var(--accent-color)] text-white text-base font-semibold shadow-lg transition-all hover:shadow-xl hover:brightness-105">
+                  Explore Services
+                </a>
+                <a href="learnmore_article.html" class="flex min-w-[160px] items-center justify-center rounded-full h-12 px-8 bg-white text-[var(--text-primary)] text-base font-semibold shadow-md hover:shadow-lg hover:bg-gray-50">
+                  Learn More
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="w-full lg:w-1/2 flex justify-center">
+          <div 
+           class="w-full max-w-md aspect-square bg-center bg-no-repeat bg-cover rounded-3xl shadow-2xl" 
+            style='background-image: url("https://media.istockphoto.com/id/1298958366/vector/mental-health-care-treatment-concept-specialist-doctor-work-to-give-psychology-therapy-tiny.jpg?s=612x612&w=0&k=20&c=5C6Y_getwh3i5TCw-Gx5iuFEK29ZTqKTtqFquZHXtbE=");'
+          ></div>
+          </div>
+
+        </div>
+      </div>
+    </main>
+
+    <footer class="bg-white">
+      <div class="container mx-auto px-6 py-8">
+        <div class="flex flex-col items-center justify-between gap-6 sm:flex-row">
+          <div class="flex flex-wrap items-center justify-center gap-x-8 gap-y-4">
+            <a href="TERMS N CONDITIONS.html" class="text-[var(--text-secondary)] hover:text-[var(--text-primary)] text-sm font-medium transition-colors">Privacy Policy</a>
+            <a href="TERMS N CONDITIONS.html" class="text-[var(--text-secondary)] hover:text-[var(--text-primary)] text-sm font-medium transition-colors">Terms of Service</a>
+            <a href="CONTACT.html" class="text-[var(--text-secondary)] hover:text-[var(--text-primary)] text-sm font-medium transition-colors">Contact Us</a>
+          </div>
+          <p class="text-[var(--text-secondary)] text-sm">© 2025 MindNest. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

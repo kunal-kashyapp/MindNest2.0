@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MindNest - Resource Hub</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #d1fae5, #fef9c3);
+      color: #333;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .navbar h2 {
+      margin: 0;
+      color: #047857;
+    }
+    .navbar button {
+      background: #047857;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .navbar button:hover {
+      background: #065f46;
+    }
+
+    /* Page Header */
+    .header {
+      text-align: center;
+      padding: 50px 20px 20px;
+    }
+    .header h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+      color: #1f2937;
+    }
+    .header p {
+      color: #4b5563;
+      max-width: 600px;
+      margin: 0 auto;
+      font-size: 16px;
+    }
+
+    /* Resource Cards */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+    .icon {
+      font-size: 40px;
+      margin-bottom: 15px;
+    }
+    .card h3 {
+      margin: 10px 0;
+      color: #1f2937;
+    }
+    .card p {
+      color: #6b7280;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+    .card a {
+      display: inline-block;
+      text-decoration: none;
+      background: #047857;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 20px;
+      font-size: 14px;
+      transition: background 0.2s;
+    }
+    .card a:hover {
+      background: #065f46;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #4b5563;
+      background: white;
+      border-top: 1px solid #e5e7eb;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <h2>MindNest</h2>
+    <button>Find Centres on Map</button>
+  </div>
+
+  <!-- Header -->
+  <div class="header">
+    <h1>Resource Hub</h1>
+    <p>Explore videos and relaxation audios designed to support student mental health and well-being.</p>
+  </div>
+
+  <!-- Resource Cards -->
+<div class="grid">
+  <div class="card">
+    <div class="icon">🎧</div>
+    <h3>Relaxation Audios</h3>
+    <p>Guided meditations and calming audio tracks to reduce stress.</p>
+    <a href="audios.html">Explore</a>
+  </div>
+  
+  <div class="card">
+    <div class="icon">🎥</div>
+    <h3>Videos</h3>
+    <p>Short educational videos on coping strategies and mindfulness.</p>
+    <a href="videos.html">Explore</a>
+  </div>
+  
+  <div class="card">
+    <div class="icon">🎙️</div>
+    <h3>Podcasts</h3>
+    <p>Expert talks and inspiring student stories on mental health and well-being.</p>
+    <a href="podcasts.html">Explore</a>
+  </div>
+</div>
+
+  <!-- Footer -->
+  <div class="footer">
+    © 2025 MindNest. All rights reserved.
+  </div>
+
+</body>
+</html>

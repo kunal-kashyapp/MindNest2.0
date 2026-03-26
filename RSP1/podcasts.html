@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MindNest - Podcasts</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #d1fae5, #fef9c3);
+      color: #333;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .navbar h2 {
+      margin: 0;
+      color: #047857;
+    }
+    .navbar button {
+      background: #047857;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .navbar button:hover {
+      background: #065f46;
+    }
+
+    /* Page Header */
+    .header {
+      text-align: center;
+      padding: 50px 20px 20px;
+    }
+    .header h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+      color: #1f2937;
+    }
+    .header p {
+      color: #4b5563;
+      max-width: 600px;
+      margin: 0 auto;
+      font-size: 16px;
+    }
+
+    /* Podcast Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      padding: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+    .thumbnail {
+      width: 100%;
+      height: 200px;         /* Equal size */
+      object-fit: cover;     /* Crop/scale to fit */
+      display: block;
+    }
+    .content {
+      padding: 20px;
+    }
+    .content h3 {
+      margin: 10px 0;
+      color: #1f2937;
+    }
+    .content p {
+      color: #6b7280;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+    .content a {
+      display: inline-block;
+      text-decoration: none;
+      background: #047857;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 20px;
+      font-size: 14px;
+      transition: background 0.2s;
+    }
+    .content a:hover {
+      background: #065f46;
+    }
+
+    /* Section Titles */
+    .section-title {
+      text-align: center;
+      font-size: 28px;
+      margin-top: 40px;
+      color: #065f46;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #4b5563;
+      background: white;
+      border-top: 1px solid #e5e7eb;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <h2>MindNest</h2>
+    <button>Find Centres on Map</button>
+  </div>
+
+  <!-- Header -->
+  <div class="header">
+    <h1>Podcasts</h1>
+    <p>Listen to expert talks and inspiring student stories on mental health and well-being.</p>
+  </div>
+
+  <!-- English Podcasts -->
+  <h2 class="section-title">English</h2>
+  <div class="grid">
+    <!-- English Podcast Cards -->
+    <!-- English 1 -->
+    <div class="card">
+      <img class="thumbnail" src="https://img.youtube.com/vi/FN0_ow76hU8/hqdefault.jpg" alt="Podcast Thumbnail">
+      <div class="content">
+        <h3>Your Phone & Sitting Are Destroying Your Brain</h3>
+        <p>Dr. Aditi Nerurkar explains how excessive screen time and sitting impact our brain and shares practical strategies to reset and reclaim mental health.</p>
+        <a href="https://www.youtube.com/watch?v=FN0_ow76hU8" target="_blank">Listen Now</a>
+      </div>
+    </div>
+    <!-- English 2 -->
+    <div class="card">
+      <img class="thumbnail" src="https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/8e62b9ec-121d-4c8d-abcc-1613b9c4cff3/HaileyHardcastle_2020X-embed.jpg" alt="Podcast Thumbnail">
+      <div class="content">
+        <h3>The Necessity of Mental Health Days in Schools</h3>
+        <p>Hailey Hardcastle shares why mental health days are essential for students and how schools can support their well-being.</p>
+        <a href="https://youtu.be/1qq7lDL-bzY" target="_blank">Listen Now</a>
+      </div>
+    </div>
+    <!-- English 3 -->
+    <div class="card">
+      <img class="thumbnail" src="https://i.ytimg.com/vi/lDd10SWZxss/maxresdefault.jpg" alt="Podcast Thumbnail">
+      <div class="content">
+        <h3>Student Mental Health on College Campuses</h3>
+        <p>Exploring challenges students face, featuring real stories, expert insights, and strategies for managing stress and anxiety.</p>
+        <a href="https://www.youtube.com/watch?v=lDd10SWZxss" target="_blank">Listen Now</a>
+      </div>
+    </div>
+    <!-- English 4 -->
+    <div class="card">
+      <img class="thumbnail" src="https://i.ytimg.com/vi/baIOSRz37_o/maxresdefault.jpg" alt="Podcast Thumbnail">
+      <div class="content">
+        <h3>How Can College Students Improve Mental Health?</h3>
+        <p>Sonja Wasden shares her journey with mental health and advice for students to recognize signs and improve wellness.</p>
+        <a href="https://www.youtube.com/watch?v=baIOSRz37_o" target="_blank">Listen Now</a>
+      </div>
+    </div>
+    <!-- English 5 -->
+    <div class="card">
+      <img class="thumbnail" src="https://i.ytimg.com/vi/A_R-GDnFYos/maxresdefault.jpg" alt="Podcast Thumbnail">
+      <div class="content">
+        <h3>Reforming Mental Health Support for Students</h3>
+        <p>Dr. Jessi Gold discusses mental health challenges students and healthcare workers face and how to build better systems.</p>
+        <a href="https://www.youtube.com/watch?v=A_R-GDnFYos" target="_blank">Listen Now</a>
+      </div>
+    </div>
+    <!-- English 6 -->
+    <div class="card">
+      <img class="thumbnail" src="https://i.ytimg.com/vi/DFhr4pDfTLs/maxresdefault.jpg" alt="Podcast Thumbnail">
+      <div class="content">
+        <h3>Annie's Story: Student Mental Health</h3>
+        <p>Annie shares her struggles with anxiety and depression at university and suggests better support systems for students.</p>
+        <a href="https://www.youtube.com/watch?v=DFhr4pDfTLs" target="_blank">Listen Now</a>
+      </div>
+    </div>
+    <!-- English 7 -->
+    <div class="card">
+      <img class="thumbnail" src="https://i.ytimg.com/vi/HOVnp60E3-k/sddefault.jpg" alt="Podcast Thumbnail">
+      <div class="content">
+        <h3>Wellbeing, Mental Health & Student Support</h3>
+        <p>A discussion with tutors and students about thriving at university with confidence and care.</p>
+        <a href="https://www.youtube.com/watch?v=HOVnp60E3-k" target="_blank">Listen Now</a>
+      </div>
+    </div>
+    <!-- English 8 -->
+    <div class="card">
+      <img class="thumbnail" src="https://i.ytimg.com/vi/ur8TZf6HWSs/maxresdefault.jpg" alt="Podcast Thumbnail">
+      <div class="content">
+        <h3>Shedding Light on Student Depression</h3>
+        <p>A student shares their journey with depression, breaking stigma and encouraging others to seek help.</p>
+        <a href="https://www.youtube.com/watch?v=ur8TZf6HWSs" target="_blank">Listen Now</a>
+      </div>
+    </div>
+    <!-- English 9 -->
+    <div class="card">
+      <img class="thumbnail" src="https://i.ytimg.com/vi/VGRrVBMPWtk/maxresdefault.jpg" alt="Podcast Thumbnail">
+      <div class="content">
+        <h3>Student Experiences: Managing Mental Health</h3>
+        <p>University students candidly share struggles with stress and anxiety, and how they coped and thrived.</p>
+        <a href="https://www.youtube.com/watch?v=VGRrVBMPWtk" target="_blank">Listen Now</a>
+      </div>
+    </div>
+    <!-- English 10 -->
+    <div class="card">
+      <img class="thumbnail" src="https://i.ytimg.com/vi/EpF0iaYOjjM/maxresdefault.jpg" alt="Podcast Thumbnail">
+      <div class="content">
+        <h3>Journeys Through Mental Health - Ray's Story</h3>
+        <p>Ray shares their lived experience with mental health challenges, showing resilience and recovery.</p>
+        <a href="https://www.youtube.com/watch?v=EpF0iaYOjjM" target="_blank">Listen Now</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hindi Podcasts -->
+  <h2 class="section-title">Hindi</h2>
+  <div class="grid">
+    <!-- Hindi Podcast 1 -->
+    <div class="card">
+      <img class="thumbnail" src="https://i.ytimg.com/vi/Yna4sq-A3Lo/maxresdefault.jpg" alt="Podcast Thumbnail">
+      <div class="content">
+        <h3>How Overthinking & Anxiety Affects Students | Cazual Talk with ‪@drsatyakanttrivedi-psychia1413‬</h3>
+        <p>The pressure of exams, overthinking, and the stigma around mental health – these are challenges that millions of students face today. In this insightful conversation, Dr. Satyakant Trivedi, a senior psychiatrist and author, joins Vijender Chauhan to discuss the mental health crisis among students, the impact of social media, and how toxic motivation culture is leading many aspirants towards anxiety and depression.</p>
+        <a href="https://www.youtube.com/watch?v=Yna4sq-A3Lo" target="_blank">Listen Now</a>
+      </div>
+    </div>
+    <!-- Hindi Podcast 2 -->
+    <div class="card">
+      <img class="thumbnail" src="https://i.ytimg.com/vi/hiCtcEusaFY/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAzjOAyo1NT3Tk8K6Cr5odo_QaspA" alt="Podcast Thumbnail">
+      <div class="content">
+        <h3>Mental Health, Depression and Anxiety Ft. Kavyal Sedani</h3>
+        <p>In this podcast Kavyal Sadani explains how Mental health issues impact our mind and body, and that there are physical symptoms we can experience in the body. Our body part gets affected by stress and other kinds of negative emotions and starts giving us signals that we need to understand.</p>
+        <a href="https://www.youtube.com/watch?v=hiCtcEusaFY" target="_blank">Listen Now</a>
+      </div>
+    </div>
+    <!-- Hindi Podcast 3 -->
+    <div class="card">
+      <img class="thumbnail" src="https://i.ytimg.com/vi/UbxNqV9Ito4/maxresdefault.jpg" alt="Podcast Thumbnail">
+      <div class="content">
+        <h3>Make Mental Health your priority | Sunita Bajaj</h3>
+        <p> Ms. Bajaj created awareness about the degrading mental health of Indian youth and urged them to come forward and seek ehelp. Ms. Sunita Bajaj is a child development consultant and a behavioral - guidance counselor a career spanning over 25 years in the education industry</p>
+        <a href="https://www.youtube.com/watch?v=UbxNqV9Ito4" target="_blank">Listen Now</a>
+      </div>
+    </div>
+    <!-- Hindi Podcast 4 -->
+    <div class="card">
+      <img class="thumbnail" src="https://i.ytimg.com/vi/MFyEwdpC5pM/maxresdefault.jpg" alt="Podcast Thumbnail">
+      <div class="content">
+        <h3>Dr. Samir Parikh - Understanding Sadness, Anxiety, Depression & ADHD</h3>
+        <p>In this episode, we talked about depression, anxiety, why people feel depressed, and the effect of bullying on a person’s mental health, when you should visit a doctor, why people self-diagnose themselves, and much more. We also discuss ADHD and how it can affect daily life, the impact of bullying on mental health, particularly in the digital age, and the importance of seeking professional help for various mental health conditions.</p>
+        <a href="https://www.youtube.com/watch?v=MFyEwdpC5pM" target="_blank">Listen Now</a>
+      </div>
+    </div>
+    <!-- Hindi Podcast 5 -->
+    <div class="card">
+      <img class="thumbnail" src="https://i.ytimg.com/vi/I7eAd8WKLpA/maxresdefault.jpg" alt="Podcast Thumbnail">
+      <div class="content">
+        <h3>My Honest Depression Story as Student! Reality of India's Mental Health!</h3>
+        <p>A student sharing their personal journey with depression, what helped, what didn’t, etc</p>
+        <a href="https://www.youtube.com/watch?v=I7eAd8WKLpA" target="_blank">Listen Now</a>
+      </div>
+    </div>
+    <!-- Hindi Podcast 6 -->
+    <div class="card">
+      <img class="thumbnail" src="https://i.ytimg.com/vi/U1xEHWL3_VU/sddefault.jpg" alt="Podcast Thumbnail">
+      <div class="content">
+        <h3>Mental Health Awareness in Hindi l Mental Health Ke Liye Kya Kare l Dr Kashika Jain</h3>
+        <p>Dr. Kashika Jain, an internationally renowned clinical psychologist and hypnotherapist. Mental health is a crucial aspect of our lives, yet it is often overlooked. Dr. Kashika Jain will shed light on various mental health challenges and provide practical tips on how to manage them effectively. Whether you're seeking support for yourself or a loved one, this video aims to educate and empower you.</p>
+        <a href="https://www.youtube.com/watch?v=U1xEHWL3_VU" target="_blank">Listen Now</a>
+      </div>
+    </div>
+    <!-- Hindi Podcast 7 -->
+    <div class="card">
+      <img class="thumbnail" src="https://i.ytimg.com/vi/eAK14VoY7C0/sddefault.jpg" alt="Podcast Thumbnail">
+      <div class="content">
+        <h3>How to deal with Depression and Anxiety? By Sandeep Maheshwari</h3>
+        <p>Sandeep Maheshwari is a name among millions who struggled, failed and surged ahead in search of success, happiness and contentment. Just like any middle class guy, he too had a bunch of unclear dreams and a blurred vision of his goals in life. All he had was an undying learning attitude to hold on to. Rowing through ups and downs, it was time that taught him the true meaning of his life.</p>
+        <a href="https://www.youtube.com/watch?v=eAK14VoY7C0" target="_blank">Listen Now</a>
+      </div>
+    </div>
+    <!-- Hindi Podcast 8 -->
+    <div class="card">
+      <img class="thumbnail" src="https://i.ytimg.com/vi/yc7XDfjA1BA/maxresdefault.jpg" alt="Podcast Thumbnail">
+      <div class="content">
+        <h3>Mental Health & Well Being | Activities to help students | ‪@ibigwonder‬ | Sapna Agrawal</h3>
+        <p>Dr Sapna Agrawal is an astute academician, dynamic and socially active with qualitative experience of more than 22 years at higher echelon for Knowledge management, Children education, Training and Development, Child Psychology, Science and its spiritual understanding.Armed forces Background with core competency in leadership skills and high values. Able to Conceptualize & Setup Schools. Right dissemination of Education & Quality can position & help all stakeholders in a school. </p>
+        <a href="https://www.youtube.com/watch?v=yc7XDfjA1BA" target="_blank">Listen Now</a>
+      </div>
+    </div>
+    <!-- Hindi Podcast 9 -->
+    <div class="card">
+      <img class="thumbnail" src="https://i.ytimg.com/vi/wsIW6zDG_oQ/maxresdefault.jpg" alt="Podcast Thumbnail">
+      <div class="content">
+        <h3>Pyaar, Parivaar aur Pressure: Navigating Youth Mental Health in India</h3>
+        <p>Stress, anxiety, parental pressure, social media burnout—Indian youth are struggling, but no one talks about it. Why is mental health still a taboo? Is it “bas tension hai, nikal jayega” or something more serious?</p>
+        <a href="https://www.youtube.com/watch?v=wsIW6zDG_oQ" target="_blank">Listen Now</a>
+      </div>
+    </div>
+    <!-- Hindi Podcast 10 -->
+    <div class="card">
+      <img class="thumbnail" src="https://i.ytimg.com/vi/sMuheiO3E-U/maxresdefault.jpg" alt="Podcast Thumbnail">
+      <div class="content">
+        <h3>Stress Causes Cancer? - Early Signs, Trauma Healing & Food | Dr Tarang Krishna</h3>
+        <p>In today’s episode, we have Dr. Tarang Krishna, Cancer Healer, Coach and MD of Cancer Healer Center in conversation with Raj Shamani. In this discussion, we break down cancer myths, reveal lifestyle tips to minimise risk, and in-depth discuss possible causes of cancer. Dr Krishna explains that cancer attacks your body's weakest points, often starting with constant irritation you shouldn't ignore. With 8 lakh annual cases in India, early detection is critical for survival. He reveals that 70% of cancers can be prevented through lifestyle changes - especially by reducing stress, sugar, and processed foods. Your diet directly impacts your cancer risk, and some foods also help to fight it. Dr. Krishna warns about overlooked dangers like blood cancer (which often begins with just fever) and emotional trauma's role in cancer development.</p>
+        <a href="https://www.youtube.com/watch?v=sMuheiO3E-U" target="_blank">Listen Now</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    © 2025 MindNest. All rights reserved.
+  </div>
+
+</body>
+</html>

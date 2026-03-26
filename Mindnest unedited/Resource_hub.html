@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MindNest - Resource Hub</title>
+
+  <!-- Google Fonts and Material Symbols -->
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+  <!-- Favicon (placeholder, update as needed) -->
+  <link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+  <style type="text/tailwindcss">
+    :root {
+      --primary-color: #84dbcd;
+      --secondary-color: #d7f7ec;
+    }
+    .fade-in {
+      animation: fadeIn 1s ease-in-out;
+    }
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+</head>
+<body class="bg-gray-50" style="font-family: 'Poppins', 'Inter', 'Lato', Arial, sans-serif;">
+<div class="relative flex min-h-screen w-full flex-col bg-white group/design-root overflow-x-hidden">
+
+  <div class="layout-container flex h-full grow flex-col">
+    <!-- MindNest Header Navbar (Ditto) -->
+    <header class="flex items-center justify-start whitespace-nowrap px-10 py-4 shadow-sm">
+      <div class="flex items-center gap-3 text-slate-800">
+        <img src="MindNest Logo without eext.png" alt="MindNest Logo" class="h-8 w-auto"/>
+        <h2 class="text-2xl font-bold" style="color:hsl(152,69%,19%)">
+          <a href="HOME.html" style="text-decoration: none;">MindNest</a>
+        </h2>
+      </div>
+      <div class="flex flex-1 justify-end gap-8">
+        <div class="flex items-center gap-8">
+          <a class="text-slate-600 text-base font-medium hover:text-[var(--primary-color)] transition-colors" href="HOME.html">Home</a>
+          <a class="text-slate-600 text-base font-medium hover:text-[var(--primary-color)] transition-colors" href="ABOUT.html">About</a>
+          <a class="text-slate-600 text-base font-medium hover:text-[var(--primary-color)] transition-colors" href="IMPACT.html">Services</a>
+          <a class="text-slate-600 text-base font-medium hover:text-[var(--primary-color)] transition-colors" href="Resource_hub.html">Resources</a>
+          <a class="text-slate-600 text-base font-medium hover:text-[var(--primary-color)] transition-colors" href="CONTACT.html">Contact</a>
+        </div>
+        <a href="profiledashboard.html"
+            class="flex min-w-[90px] items-center justify-center rounded-full h-11 px-6 bg-[var(--accent-color)] text-green text-sm font-semibold shadow-md hover:shadow-lg hover:brightness-105 transition-all">
+            Profile
+          </a>
+      </div>
+    </header>
+
+    <!-- Section Header -->
+    <main class="flex-1 w-full">
+      <section class="header text-center py-12">
+        <h1 class="text-slate-800 text-4xl font-bold mb-4">Resource Hub</h1>
+        <p class="text-slate-600 mx-auto text-lg max-w-xl">
+          Explore videos, podcasts, and relaxation audios designed to support student mental health and well-being.
+        </p>
+      </section>
+
+      <!-- Resource Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-8 pb-16 max-w-4xl mx-auto">
+        <div class="card flex flex-col gap-4 rounded-3xl border border-transparent bg-white hover:bg-[rgb(255,242,226)] p-6 text-center items-center shadow-lg shadow-gray-200/50 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+          <div class="icon w-16 h-16 rounded-full bg-[var(--primary-color)] flex items-center justify-center text-accent-color mb-4 text-4xl">🎧</div>
+          <h3 class="text-text-primary text-xl font-semibold leading-tight">Relaxation Audios</h3>
+          <p class="text-text-secondary text-base font-normal leading-relaxed">Guided meditations and calming audio tracks to reduce stress.</p>
+          <a class="text-white bg-[var(--primary-color)] px-4 py-2 rounded-2xl hover:bg-[var(--secondary-color)] transition-colors" href="audios.html">Explore</a>
+        </div>
+        <div class="card flex flex-col gap-4 rounded-3xl border border-transparent bg-white hover:bg-[rgb(255,242,226)] p-6 text-center items-center shadow-lg shadow-gray-200/50 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+          <div class="icon w-16 h-16 rounded-full bg-[var(--primary-color)] flex items-center justify-center text-accent-color mb-4 text-4xl">🎥</div>
+          <h3 class="text-text-primary text-xl font-semibold leading-tight">Videos</h3>
+          <p class="text-text-secondary text-base font-normal leading-relaxed">Short educational videos on coping strategies and mindfulness.</p>
+          <a class="text-white bg-[var(--primary-color)] px-4 py-2 rounded-2xl hover:bg-[var(--secondary-color)] transition-colors" href="videos.html">Explore</a>
+        </div>
+        <div class="card flex flex-col gap-4 rounded-3xl border border-transparent bg-white hover:bg-[rgb(255,242,226)] p-6 text-center items-center shadow-lg shadow-gray-200/50 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+          <div class="icon w-16 h-16 rounded-full bg-[var(--primary-color)] flex items-center justify-center text-accent-color mb-4 text-4xl">🎙️</div>
+          <h3 class="text-text-primary text-xl font-semibold leading-tight">Podcasts</h3>
+          <p class="text-text-secondary text-base font-normal leading-relaxed">Listen to expert talks and student stories on mental health topics.</p>
+          <a class="text-white bg-[var(--primary-color)] px-4 py-2 rounded-2xl hover:bg-[var(--secondary-color)] transition-colors" href="podcasts.html">Explore</a>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[var(--secondary-color)] py-10 px-5 text-center">
+      <div class="mx-auto max-w-6xl">
+        <div class="flex flex-wrap items-center justify-center gap-x-8 gap-y-4 mb-6">
+          <a class="text-slate-600 text-base hover:text-[var(--primary-color)] transition-colors" href="TERMS N CONDITIONS.html">Privacy Policy</a>
+          <a class="text-slate-600 text-base hover:text-[var(--primary-color)] transition-colors" href="TERMS N CONDITIONS.html">Terms of Service</a>
+          <a class="text-slate-600 text-base hover:text-[var(--primary-color)] transition-colors" href="CONTACT.html">Contact Us</a>
+        </div>
+        <p class="text-slate-500 text-sm">© 2024 MindNest. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+</div>
+</body>
+</html>
